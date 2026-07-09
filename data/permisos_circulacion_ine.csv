@@ -1,0 +1,1729 @@
+ANYO,REGION,TIPO_VEHICULO,TECNOLOGIA,CANTIDAD_VEHICULOS
+2021,Arica y Parinacota,Automóvil,Catalítico,24239
+2021,Arica y Parinacota,Automóvil,No catalítico,5393
+2021,Arica y Parinacota,Automóvil,Híbrido,2249
+2021,Arica y Parinacota,Automóvil,Eléctrico,1268
+2021,Arica y Parinacota,Camioneta,Catalítico,7703
+2021,Arica y Parinacota,Camioneta,No catalítico,1920
+2021,Arica y Parinacota,Camioneta,Híbrido,807
+2021,Arica y Parinacota,Camioneta,Eléctrico,463
+2021,Arica y Parinacota,Motocicleta,Catalítico,4203
+2021,Arica y Parinacota,Motocicleta,No catalítico,902
+2021,Arica y Parinacota,Motocicleta,Híbrido,379
+2021,Arica y Parinacota,Motocicleta,Eléctrico,217
+2021,Arica y Parinacota,Furgón,Catalítico,2693
+2021,Arica y Parinacota,Furgón,No catalítico,629
+2021,Arica y Parinacota,Furgón,Híbrido,251
+2021,Arica y Parinacota,Furgón,Eléctrico,150
+2021,Arica y Parinacota,Camión,Catalítico,2304
+2021,Arica y Parinacota,Camión,No catalítico,534
+2021,Arica y Parinacota,Camión,Híbrido,227
+2021,Arica y Parinacota,Camión,Eléctrico,127
+2021,Arica y Parinacota,Bus,Catalítico,1322
+2021,Arica y Parinacota,Bus,No catalítico,316
+2021,Arica y Parinacota,Bus,Híbrido,132
+2021,Arica y Parinacota,Bus,Eléctrico,77
+2021,Arica y Parinacota,Taxi,Catalítico,1315
+2021,Arica y Parinacota,Taxi,No catalítico,325
+2021,Arica y Parinacota,Taxi,Híbrido,128
+2021,Arica y Parinacota,Taxi,Eléctrico,73
+2021,Arica y Parinacota,Minibús,Catalítico,871
+2021,Arica y Parinacota,Minibús,No catalítico,210
+2021,Arica y Parinacota,Minibús,Híbrido,90
+2021,Arica y Parinacota,Minibús,Eléctrico,50
+2021,Arica y Parinacota,Otros,Catalítico,863
+2021,Arica y Parinacota,Otros,No catalítico,203
+2021,Arica y Parinacota,Otros,Híbrido,89
+2021,Arica y Parinacota,Otros,Eléctrico,47
+2021,Tarapacá,Automóvil,Catalítico,35367
+2021,Tarapacá,Automóvil,No catalítico,8501
+2021,Tarapacá,Automóvil,Híbrido,3494
+2021,Tarapacá,Automóvil,Eléctrico,1990
+2021,Tarapacá,Camioneta,Catalítico,12064
+2021,Tarapacá,Camioneta,No catalítico,2735
+2021,Tarapacá,Camioneta,Híbrido,1190
+2021,Tarapacá,Camioneta,Eléctrico,674
+2021,Tarapacá,Motocicleta,Catalítico,5790
+2021,Tarapacá,Motocicleta,No catalítico,1447
+2021,Tarapacá,Motocicleta,Híbrido,605
+2021,Tarapacá,Motocicleta,Eléctrico,321
+2021,Tarapacá,Furgón,Catalítico,3872
+2021,Tarapacá,Furgón,No catalítico,906
+2021,Tarapacá,Furgón,Híbrido,387
+2021,Tarapacá,Furgón,Eléctrico,218
+2021,Tarapacá,Camión,Catalítico,3344
+2021,Tarapacá,Camión,No catalítico,811
+2021,Tarapacá,Camión,Híbrido,330
+2021,Tarapacá,Camión,Eléctrico,179
+2021,Tarapacá,Bus,Catalítico,2038
+2021,Tarapacá,Bus,No catalítico,481
+2021,Tarapacá,Bus,Híbrido,188
+2021,Tarapacá,Bus,Eléctrico,109
+2021,Tarapacá,Taxi,Catalítico,1984
+2021,Tarapacá,Taxi,No catalítico,478
+2021,Tarapacá,Taxi,Híbrido,196
+2021,Tarapacá,Taxi,Eléctrico,107
+2021,Tarapacá,Minibús,Catalítico,1391
+2021,Tarapacá,Minibús,No catalítico,323
+2021,Tarapacá,Minibús,Híbrido,127
+2021,Tarapacá,Minibús,Eléctrico,73
+2021,Tarapacá,Otros,Catalítico,1372
+2021,Tarapacá,Otros,No catalítico,316
+2021,Tarapacá,Otros,Híbrido,134
+2021,Tarapacá,Otros,Eléctrico,76
+2021,Antofagasta,Automóvil,Catalítico,87853
+2021,Antofagasta,Automóvil,No catalítico,19895
+2021,Antofagasta,Automóvil,Híbrido,8440
+2021,Antofagasta,Automóvil,Eléctrico,4673
+2021,Antofagasta,Camioneta,Catalítico,29614
+2021,Antofagasta,Camioneta,No catalítico,7005
+2021,Antofagasta,Camioneta,Híbrido,2905
+2021,Antofagasta,Camioneta,Eléctrico,1719
+2021,Antofagasta,Motocicleta,Catalítico,14537
+2021,Antofagasta,Motocicleta,No catalítico,3718
+2021,Antofagasta,Motocicleta,Híbrido,1390
+2021,Antofagasta,Motocicleta,Eléctrico,843
+2021,Antofagasta,Furgón,Catalítico,10198
+2021,Antofagasta,Furgón,No catalítico,2401
+2021,Antofagasta,Furgón,Híbrido,959
+2021,Antofagasta,Furgón,Eléctrico,578
+2021,Antofagasta,Camión,Catalítico,8291
+2021,Antofagasta,Camión,No catalítico,1893
+2021,Antofagasta,Camión,Híbrido,772
+2021,Antofagasta,Camión,Eléctrico,445
+2021,Antofagasta,Bus,Catalítico,5050
+2021,Antofagasta,Bus,No catalítico,1141
+2021,Antofagasta,Bus,Híbrido,501
+2021,Antofagasta,Bus,Eléctrico,279
+2021,Antofagasta,Taxi,Catalítico,5107
+2021,Antofagasta,Taxi,No catalítico,1163
+2021,Antofagasta,Taxi,Híbrido,479
+2021,Antofagasta,Taxi,Eléctrico,279
+2021,Antofagasta,Minibús,Catalítico,3241
+2021,Antofagasta,Minibús,No catalítico,780
+2021,Antofagasta,Minibús,Híbrido,311
+2021,Antofagasta,Minibús,Eléctrico,191
+2021,Antofagasta,Otros,Catalítico,3369
+2021,Antofagasta,Otros,No catalítico,751
+2021,Antofagasta,Otros,Híbrido,331
+2021,Antofagasta,Otros,Eléctrico,193
+2021,Atacama,Automóvil,Catalítico,36983
+2021,Atacama,Automóvil,No catalítico,8944
+2021,Atacama,Automóvil,Híbrido,3753
+2021,Atacama,Automóvil,Eléctrico,2112
+2021,Atacama,Camioneta,Catalítico,12724
+2021,Atacama,Camioneta,No catalítico,3157
+2021,Atacama,Camioneta,Híbrido,1338
+2021,Atacama,Camioneta,Eléctrico,722
+2021,Atacama,Motocicleta,Catalítico,6807
+2021,Atacama,Motocicleta,No catalítico,1507
+2021,Atacama,Motocicleta,Híbrido,626
+2021,Atacama,Motocicleta,Eléctrico,383
+2021,Atacama,Furgón,Catalítico,4489
+2021,Atacama,Furgón,No catalítico,1097
+2021,Atacama,Furgón,Híbrido,434
+2021,Atacama,Furgón,Eléctrico,250
+2021,Atacama,Camión,Catalítico,3731
+2021,Atacama,Camión,No catalítico,899
+2021,Atacama,Camión,Híbrido,343
+2021,Atacama,Camión,Eléctrico,198
+2021,Atacama,Bus,Catalítico,2291
+2021,Atacama,Bus,No catalítico,515
+2021,Atacama,Bus,Híbrido,205
+2021,Atacama,Bus,Eléctrico,125
+2021,Atacama,Taxi,Catalítico,2238
+2021,Atacama,Taxi,No catalítico,549
+2021,Atacama,Taxi,Híbrido,208
+2021,Atacama,Taxi,Eléctrico,123
+2021,Atacama,Minibús,Catalítico,1488
+2021,Atacama,Minibús,No catalítico,363
+2021,Atacama,Minibús,Híbrido,140
+2021,Atacama,Minibús,Eléctrico,81
+2021,Atacama,Otros,Catalítico,1499
+2021,Atacama,Otros,No catalítico,342
+2021,Atacama,Otros,Híbrido,151
+2021,Atacama,Otros,Eléctrico,82
+2021,Coquimbo,Automóvil,Catalítico,56983
+2021,Coquimbo,Automóvil,No catalítico,14188
+2021,Coquimbo,Automóvil,Híbrido,5734
+2021,Coquimbo,Automóvil,Eléctrico,3082
+2021,Coquimbo,Camioneta,Catalítico,19590
+2021,Coquimbo,Camioneta,No catalítico,4841
+2021,Coquimbo,Camioneta,Híbrido,2032
+2021,Coquimbo,Camioneta,Eléctrico,1160
+2021,Coquimbo,Motocicleta,Catalítico,10329
+2021,Coquimbo,Motocicleta,No catalítico,2322
+2021,Coquimbo,Motocicleta,Híbrido,971
+2021,Coquimbo,Motocicleta,Eléctrico,564
+2021,Coquimbo,Furgón,Catalítico,6606
+2021,Coquimbo,Furgón,No catalítico,1590
+2021,Coquimbo,Furgón,Híbrido,666
+2021,Coquimbo,Furgón,Eléctrico,359
+2021,Coquimbo,Camión,Catalítico,5568
+2021,Coquimbo,Camión,No catalítico,1345
+2021,Coquimbo,Camión,Híbrido,551
+2021,Coquimbo,Camión,Eléctrico,297
+2021,Coquimbo,Bus,Catalítico,3196
+2021,Coquimbo,Bus,No catalítico,769
+2021,Coquimbo,Bus,Híbrido,341
+2021,Coquimbo,Bus,Eléctrico,182
+2021,Coquimbo,Taxi,Catalítico,3435
+2021,Coquimbo,Taxi,No catalítico,762
+2021,Coquimbo,Taxi,Híbrido,330
+2021,Coquimbo,Taxi,Eléctrico,183
+2021,Coquimbo,Minibús,Catalítico,2320
+2021,Coquimbo,Minibús,No catalítico,526
+2021,Coquimbo,Minibús,Híbrido,222
+2021,Coquimbo,Minibús,Eléctrico,126
+2021,Coquimbo,Otros,Catalítico,2273
+2021,Coquimbo,Otros,No catalítico,541
+2021,Coquimbo,Otros,Híbrido,209
+2021,Coquimbo,Otros,Eléctrico,122
+2021,Valparaíso,Automóvil,Catalítico,233682
+2021,Valparaíso,Automóvil,No catalítico,56369
+2021,Valparaíso,Automóvil,Híbrido,21803
+2021,Valparaíso,Automóvil,Eléctrico,13340
+2021,Valparaíso,Camioneta,Catalítico,82586
+2021,Valparaíso,Camioneta,No catalítico,18034
+2021,Valparaíso,Camioneta,Híbrido,8061
+2021,Valparaíso,Camioneta,Eléctrico,4341
+2021,Valparaíso,Motocicleta,Catalítico,38875
+2021,Valparaíso,Motocicleta,No catalítico,9069
+2021,Valparaíso,Motocicleta,Híbrido,3906
+2021,Valparaíso,Motocicleta,Eléctrico,2303
+2021,Valparaíso,Furgón,Catalítico,25626
+2021,Valparaíso,Furgón,No catalítico,6069
+2021,Valparaíso,Furgón,Híbrido,2472
+2021,Valparaíso,Furgón,Eléctrico,1430
+2021,Valparaíso,Camión,Catalítico,21934
+2021,Valparaíso,Camión,No catalítico,5074
+2021,Valparaíso,Camión,Híbrido,2076
+2021,Valparaíso,Camión,Eléctrico,1208
+2021,Valparaíso,Bus,Catalítico,13554
+2021,Valparaíso,Bus,No catalítico,3151
+2021,Valparaíso,Bus,Híbrido,1319
+2021,Valparaíso,Bus,Eléctrico,745
+2021,Valparaíso,Taxi,Catalítico,13218
+2021,Valparaíso,Taxi,No catalítico,3276
+2021,Valparaíso,Taxi,Híbrido,1307
+2021,Valparaíso,Taxi,Eléctrico,717
+2021,Valparaíso,Minibús,Catalítico,8525
+2021,Valparaíso,Minibús,No catalítico,2004
+2021,Valparaíso,Minibús,Híbrido,845
+2021,Valparaíso,Minibús,Eléctrico,511
+2021,Valparaíso,Otros,Catalítico,8791
+2021,Valparaíso,Otros,No catalítico,2176
+2021,Valparaíso,Otros,Híbrido,851
+2021,Valparaíso,Otros,Eléctrico,477
+2021,Metropolitana,Automóvil,Catalítico,692569
+2021,Metropolitana,Automóvil,No catalítico,163960
+2021,Metropolitana,Automóvil,Híbrido,64538
+2021,Metropolitana,Automóvil,Eléctrico,39701
+2021,Metropolitana,Camioneta,Catalítico,233223
+2021,Metropolitana,Camioneta,No catalítico,58742
+2021,Metropolitana,Camioneta,Híbrido,23790
+2021,Metropolitana,Camioneta,Eléctrico,13270
+2021,Metropolitana,Motocicleta,Catalítico,115200
+2021,Metropolitana,Motocicleta,No catalítico,29684
+2021,Metropolitana,Motocicleta,Híbrido,11692
+2021,Metropolitana,Motocicleta,Eléctrico,6519
+2021,Metropolitana,Furgón,Catalítico,80928
+2021,Metropolitana,Furgón,No catalítico,18704
+2021,Metropolitana,Furgón,Híbrido,7608
+2021,Metropolitana,Furgón,Eléctrico,4566
+2021,Metropolitana,Camión,Catalítico,68336
+2021,Metropolitana,Camión,No catalítico,15487
+2021,Metropolitana,Camión,Híbrido,6444
+2021,Metropolitana,Camión,Eléctrico,3849
+2021,Metropolitana,Bus,Catalítico,40433
+2021,Metropolitana,Bus,No catalítico,9486
+2021,Metropolitana,Bus,Híbrido,3797
+2021,Metropolitana,Bus,Eléctrico,2327
+2021,Metropolitana,Taxi,Catalítico,39248
+2021,Metropolitana,Taxi,No catalítico,9685
+2021,Metropolitana,Taxi,Híbrido,4047
+2021,Metropolitana,Taxi,Eléctrico,2158
+2021,Metropolitana,Minibús,Catalítico,26334
+2021,Metropolitana,Minibús,No catalítico,6203
+2021,Metropolitana,Minibús,Híbrido,2643
+2021,Metropolitana,Minibús,Eléctrico,1556
+2021,Metropolitana,Otros,Catalítico,26638
+2021,Metropolitana,Otros,No catalítico,6606
+2021,Metropolitana,Otros,Híbrido,2725
+2021,Metropolitana,Otros,Eléctrico,1508
+2021,O'Higgins,Automóvil,Catalítico,96878
+2021,O'Higgins,Automóvil,No catalítico,22051
+2021,O'Higgins,Automóvil,Híbrido,9765
+2021,O'Higgins,Automóvil,Eléctrico,5112
+2021,O'Higgins,Camioneta,Catalítico,33402
+2021,O'Higgins,Camioneta,No catalítico,7834
+2021,O'Higgins,Camioneta,Híbrido,3297
+2021,O'Higgins,Camioneta,Eléctrico,1891
+2021,O'Higgins,Motocicleta,Catalítico,17177
+2021,O'Higgins,Motocicleta,No catalítico,4055
+2021,O'Higgins,Motocicleta,Híbrido,1666
+2021,O'Higgins,Motocicleta,Eléctrico,930
+2021,O'Higgins,Furgón,Catalítico,10853
+2021,O'Higgins,Furgón,No catalítico,2657
+2021,O'Higgins,Furgón,Híbrido,1073
+2021,O'Higgins,Furgón,Eléctrico,635
+2021,O'Higgins,Camión,Catalítico,9497
+2021,O'Higgins,Camión,No catalítico,2295
+2021,O'Higgins,Camión,Híbrido,921
+2021,O'Higgins,Camión,Eléctrico,527
+2021,O'Higgins,Bus,Catalítico,5801
+2021,O'Higgins,Bus,No catalítico,1341
+2021,O'Higgins,Bus,Híbrido,540
+2021,O'Higgins,Bus,Eléctrico,314
+2021,O'Higgins,Taxi,Catalítico,5580
+2021,O'Higgins,Taxi,No catalítico,1341
+2021,O'Higgins,Taxi,Híbrido,523
+2021,O'Higgins,Taxi,Eléctrico,298
+2021,O'Higgins,Minibús,Catalítico,3729
+2021,O'Higgins,Minibús,No catalítico,902
+2021,O'Higgins,Minibús,Híbrido,378
+2021,O'Higgins,Minibús,Eléctrico,210
+2021,O'Higgins,Otros,Catalítico,3891
+2021,O'Higgins,Otros,No catalítico,832
+2021,O'Higgins,Otros,Híbrido,360
+2021,O'Higgins,Otros,Eléctrico,206
+2021,Maule,Automóvil,Catalítico,111659
+2021,Maule,Automóvil,No catalítico,26609
+2021,Maule,Automóvil,Híbrido,11475
+2021,Maule,Automóvil,Eléctrico,6411
+2021,Maule,Camioneta,Catalítico,39438
+2021,Maule,Camioneta,No catalítico,9728
+2021,Maule,Camioneta,Híbrido,3832
+2021,Maule,Camioneta,Eléctrico,2259
+2021,Maule,Motocicleta,Catalítico,20855
+2021,Maule,Motocicleta,No catalítico,4876
+2021,Maule,Motocicleta,Híbrido,1993
+2021,Maule,Motocicleta,Eléctrico,1089
+2021,Maule,Furgón,Catalítico,13453
+2021,Maule,Furgón,No catalítico,3263
+2021,Maule,Furgón,Híbrido,1257
+2021,Maule,Furgón,Eléctrico,720
+2021,Maule,Camión,Catalítico,11307
+2021,Maule,Camión,No catalítico,2673
+2021,Maule,Camión,Híbrido,1043
+2021,Maule,Camión,Eléctrico,630
+2021,Maule,Bus,Catalítico,6954
+2021,Maule,Bus,No catalítico,1626
+2021,Maule,Bus,Híbrido,678
+2021,Maule,Bus,Eléctrico,361
+2021,Maule,Taxi,Catalítico,6914
+2021,Maule,Taxi,No catalítico,1596
+2021,Maule,Taxi,Híbrido,623
+2021,Maule,Taxi,Eléctrico,382
+2021,Maule,Minibús,Catalítico,4490
+2021,Maule,Minibús,No catalítico,1037
+2021,Maule,Minibús,Híbrido,441
+2021,Maule,Minibús,Eléctrico,257
+2021,Maule,Otros,Catalítico,4396
+2021,Maule,Otros,No catalítico,1039
+2021,Maule,Otros,Híbrido,416
+2021,Maule,Otros,Eléctrico,255
+2021,Ñuble,Automóvil,Catalítico,46507
+2021,Ñuble,Automóvil,No catalítico,11882
+2021,Ñuble,Automóvil,Híbrido,4569
+2021,Ñuble,Automóvil,Eléctrico,2548
+2021,Ñuble,Camioneta,Catalítico,16713
+2021,Ñuble,Camioneta,No catalítico,4091
+2021,Ñuble,Camioneta,Híbrido,1554
+2021,Ñuble,Camioneta,Eléctrico,964
+2021,Ñuble,Motocicleta,Catalítico,8249
+2021,Ñuble,Motocicleta,No catalítico,1989
+2021,Ñuble,Motocicleta,Híbrido,830
+2021,Ñuble,Motocicleta,Eléctrico,478
+2021,Ñuble,Furgón,Catalítico,5728
+2021,Ñuble,Furgón,No catalítico,1359
+2021,Ñuble,Furgón,Híbrido,552
+2021,Ñuble,Furgón,Eléctrico,298
+2021,Ñuble,Camión,Catalítico,4558
+2021,Ñuble,Camión,No catalítico,1136
+2021,Ñuble,Camión,Híbrido,434
+2021,Ñuble,Camión,Eléctrico,249
+2021,Ñuble,Bus,Catalítico,2869
+2021,Ñuble,Bus,No catalítico,647
+2021,Ñuble,Bus,Híbrido,277
+2021,Ñuble,Bus,Eléctrico,155
+2021,Ñuble,Taxi,Catalítico,2731
+2021,Ñuble,Taxi,No catalítico,686
+2021,Ñuble,Taxi,Híbrido,263
+2021,Ñuble,Taxi,Eléctrico,159
+2021,Ñuble,Minibús,Catalítico,1885
+2021,Ñuble,Minibús,No catalítico,418
+2021,Ñuble,Minibús,Híbrido,179
+2021,Ñuble,Minibús,Eléctrico,101
+2021,Ñuble,Otros,Catalítico,1792
+2021,Ñuble,Otros,No catalítico,431
+2021,Ñuble,Otros,Híbrido,174
+2021,Ñuble,Otros,Eléctrico,104
+2021,Biobío,Automóvil,Catalítico,211691
+2021,Biobío,Automóvil,No catalítico,47210
+2021,Biobío,Automóvil,Híbrido,19649
+2021,Biobío,Automóvil,Eléctrico,11618
+2021,Biobío,Camioneta,Catalítico,67935
+2021,Biobío,Camioneta,No catalítico,16841
+2021,Biobío,Camioneta,Híbrido,6880
+2021,Biobío,Camioneta,Eléctrico,3829
+2021,Biobío,Motocicleta,Catalítico,33605
+2021,Biobío,Motocicleta,No catalítico,8324
+2021,Biobío,Motocicleta,Híbrido,3554
+2021,Biobío,Motocicleta,Eléctrico,1910
+2021,Biobío,Furgón,Catalítico,23309
+2021,Biobío,Furgón,No catalítico,5581
+2021,Biobío,Furgón,Híbrido,2237
+2021,Biobío,Furgón,Eléctrico,1316
+2021,Biobío,Camión,Catalítico,18556
+2021,Biobío,Camión,No catalítico,4805
+2021,Biobío,Camión,Híbrido,1959
+2021,Biobío,Camión,Eléctrico,1054
+2021,Biobío,Bus,Catalítico,11620
+2021,Biobío,Bus,No catalítico,2833
+2021,Biobío,Bus,Híbrido,1133
+2021,Biobío,Bus,Eléctrico,641
+2021,Biobío,Taxi,Catalítico,11645
+2021,Biobío,Taxi,No catalítico,2644
+2021,Biobío,Taxi,Híbrido,1159
+2021,Biobío,Taxi,Eléctrico,642
+2021,Biobío,Minibús,Catalítico,8108
+2021,Biobío,Minibús,No catalítico,1806
+2021,Biobío,Minibús,Híbrido,745
+2021,Biobío,Minibús,Eléctrico,422
+2021,Biobío,Otros,Catalítico,7560
+2021,Biobío,Otros,No catalítico,1911
+2021,Biobío,Otros,Híbrido,738
+2021,Biobío,Otros,Eléctrico,451
+2021,La Araucanía,Automóvil,Catalítico,157051
+2021,La Araucanía,Automóvil,No catalítico,35011
+2021,La Araucanía,Automóvil,Híbrido,14925
+2021,La Araucanía,Automóvil,Eléctrico,8618
+2021,La Araucanía,Camioneta,Catalítico,51662
+2021,La Araucanía,Camioneta,No catalítico,12875
+2021,La Araucanía,Camioneta,Híbrido,5297
+2021,La Araucanía,Camioneta,Eléctrico,2913
+2021,La Araucanía,Motocicleta,Catalítico,25410
+2021,La Araucanía,Motocicleta,No catalítico,6011
+2021,La Araucanía,Motocicleta,Híbrido,2638
+2021,La Araucanía,Motocicleta,Eléctrico,1518
+2021,La Araucanía,Furgón,Catalítico,17010
+2021,La Araucanía,Furgón,No catalítico,4003
+2021,La Araucanía,Furgón,Híbrido,1690
+2021,La Araucanía,Furgón,Eléctrico,966
+2021,La Araucanía,Camión,Catalítico,14335
+2021,La Araucanía,Camión,No catalítico,3451
+2021,La Araucanía,Camión,Híbrido,1474
+2021,La Araucanía,Camión,Eléctrico,812
+2021,La Araucanía,Bus,Catalítico,8358
+2021,La Araucanía,Bus,No catalítico,2060
+2021,La Araucanía,Bus,Híbrido,882
+2021,La Araucanía,Bus,Eléctrico,476
+2021,La Araucanía,Taxi,Catalítico,8679
+2021,La Araucanía,Taxi,No catalítico,2103
+2021,La Araucanía,Taxi,Híbrido,806
+2021,La Araucanía,Taxi,Eléctrico,501
+2021,La Araucanía,Minibús,Catalítico,5620
+2021,La Araucanía,Minibús,No catalítico,1353
+2021,La Araucanía,Minibús,Híbrido,570
+2021,La Araucanía,Minibús,Eléctrico,336
+2021,La Araucanía,Otros,Catalítico,5897
+2021,La Araucanía,Otros,No catalítico,1387
+2021,La Araucanía,Otros,Híbrido,536
+2021,La Araucanía,Otros,Eléctrico,311
+2021,Los Ríos,Automóvil,Catalítico,41305
+2021,Los Ríos,Automóvil,No catalítico,9777
+2021,Los Ríos,Automóvil,Híbrido,4111
+2021,Los Ríos,Automóvil,Eléctrico,2351
+2021,Los Ríos,Camioneta,Catalítico,14395
+2021,Los Ríos,Camioneta,No catalítico,3604
+2021,Los Ríos,Camioneta,Híbrido,1471
+2021,Los Ríos,Camioneta,Eléctrico,852
+2021,Los Ríos,Motocicleta,Catalítico,7449
+2021,Los Ríos,Motocicleta,No catalítico,1767
+2021,Los Ríos,Motocicleta,Híbrido,747
+2021,Los Ríos,Motocicleta,Eléctrico,422
+2021,Los Ríos,Furgón,Catalítico,5017
+2021,Los Ríos,Furgón,No catalítico,1208
+2021,Los Ríos,Furgón,Híbrido,466
+2021,Los Ríos,Furgón,Eléctrico,268
+2021,Los Ríos,Camión,Catalítico,4164
+2021,Los Ríos,Camión,No catalítico,945
+2021,Los Ríos,Camión,Híbrido,385
+2021,Los Ríos,Camión,Eléctrico,220
+2021,Los Ríos,Bus,Catalítico,2378
+2021,Los Ríos,Bus,No catalítico,586
+2021,Los Ríos,Bus,Híbrido,228
+2021,Los Ríos,Bus,Eléctrico,137
+2021,Los Ríos,Taxi,Catalítico,2533
+2021,Los Ríos,Taxi,No catalítico,562
+2021,Los Ríos,Taxi,Híbrido,237
+2021,Los Ríos,Taxi,Eléctrico,130
+2021,Los Ríos,Minibús,Catalítico,1580
+2021,Los Ríos,Minibús,No catalítico,374
+2021,Los Ríos,Minibús,Híbrido,159
+2021,Los Ríos,Minibús,Eléctrico,90
+2021,Los Ríos,Otros,Catalítico,1572
+2021,Los Ríos,Otros,No catalítico,386
+2021,Los Ríos,Otros,Híbrido,164
+2021,Los Ríos,Otros,Eléctrico,90
+2021,Los Lagos,Automóvil,Catalítico,77855
+2021,Los Lagos,Automóvil,No catalítico,17793
+2021,Los Lagos,Automóvil,Híbrido,7128
+2021,Los Lagos,Automóvil,Eléctrico,4080
+2021,Los Lagos,Camioneta,Catalítico,27741
+2021,Los Lagos,Camioneta,No catalítico,6492
+2021,Los Lagos,Camioneta,Híbrido,2489
+2021,Los Lagos,Camioneta,Eléctrico,1541
+2021,Los Lagos,Motocicleta,Catalítico,13486
+2021,Los Lagos,Motocicleta,No catalítico,3030
+2021,Los Lagos,Motocicleta,Híbrido,1329
+2021,Los Lagos,Motocicleta,Eléctrico,717
+2021,Los Lagos,Furgón,Catalítico,8814
+2021,Los Lagos,Furgón,No catalítico,2029
+2021,Los Lagos,Furgón,Híbrido,841
+2021,Los Lagos,Furgón,Eléctrico,510
+2021,Los Lagos,Camión,Catalítico,7120
+2021,Los Lagos,Camión,No catalítico,1714
+2021,Los Lagos,Camión,Híbrido,701
+2021,Los Lagos,Camión,Eléctrico,417
+2021,Los Lagos,Bus,Catalítico,4531
+2021,Los Lagos,Bus,No catalítico,1091
+2021,Los Lagos,Bus,Híbrido,414
+2021,Los Lagos,Bus,Eléctrico,256
+2021,Los Lagos,Taxi,Catalítico,4624
+2021,Los Lagos,Taxi,No catalítico,1101
+2021,Los Lagos,Taxi,Híbrido,441
+2021,Los Lagos,Taxi,Eléctrico,244
+2021,Los Lagos,Minibús,Catalítico,2995
+2021,Los Lagos,Minibús,No catalítico,670
+2021,Los Lagos,Minibús,Híbrido,286
+2021,Los Lagos,Minibús,Eléctrico,161
+2021,Los Lagos,Otros,Catalítico,2874
+2021,Los Lagos,Otros,No catalítico,707
+2021,Los Lagos,Otros,Híbrido,288
+2021,Los Lagos,Otros,Eléctrico,158
+2021,Aysén,Automóvil,Catalítico,9199
+2021,Aysén,Automóvil,No catalítico,2196
+2021,Aysén,Automóvil,Híbrido,953
+2021,Aysén,Automóvil,Eléctrico,539
+2021,Aysén,Camioneta,Catalítico,3295
+2021,Aysén,Camioneta,No catalítico,773
+2021,Aysén,Camioneta,Híbrido,327
+2021,Aysén,Camioneta,Eléctrico,183
+2021,Aysén,Motocicleta,Catalítico,1640
+2021,Aysén,Motocicleta,No catalítico,390
+2021,Aysén,Motocicleta,Híbrido,160
+2021,Aysén,Motocicleta,Eléctrico,93
+2021,Aysén,Furgón,Catalítico,1148
+2021,Aysén,Furgón,No catalítico,270
+2021,Aysén,Furgón,Híbrido,110
+2021,Aysén,Furgón,Eléctrico,61
+2021,Aysén,Camión,Catalítico,919
+2021,Aysén,Camión,No catalítico,226
+2021,Aysén,Camión,Híbrido,88
+2021,Aysén,Camión,Eléctrico,49
+2021,Aysén,Bus,Catalítico,543
+2021,Aysén,Bus,No catalítico,133
+2021,Aysén,Bus,Híbrido,54
+2021,Aysén,Bus,Eléctrico,32
+2021,Aysén,Taxi,Catalítico,554
+2021,Aysén,Taxi,No catalítico,137
+2021,Aysén,Taxi,Híbrido,54
+2021,Aysén,Taxi,Eléctrico,32
+2021,Aysén,Minibús,Catalítico,357
+2021,Aysén,Minibús,No catalítico,85
+2021,Aysén,Minibús,Híbrido,35
+2021,Aysén,Minibús,Eléctrico,21
+2021,Aysén,Otros,Catalítico,388
+2021,Aysén,Otros,No catalítico,85
+2021,Aysén,Otros,Híbrido,35
+2021,Aysén,Otros,Eléctrico,22
+2021,Magallanes,Automóvil,Catalítico,18940
+2021,Magallanes,Automóvil,No catalítico,4688
+2021,Magallanes,Automóvil,Híbrido,1963
+2021,Magallanes,Automóvil,Eléctrico,1047
+2021,Magallanes,Camioneta,Catalítico,6651
+2021,Magallanes,Camioneta,No catalítico,1637
+2021,Magallanes,Camioneta,Híbrido,674
+2021,Magallanes,Camioneta,Eléctrico,359
+2021,Magallanes,Motocicleta,Catalítico,3172
+2021,Magallanes,Motocicleta,No catalítico,790
+2021,Magallanes,Motocicleta,Híbrido,329
+2021,Magallanes,Motocicleta,Eléctrico,182
+2021,Magallanes,Furgón,Catalítico,2276
+2021,Magallanes,Furgón,No catalítico,542
+2021,Magallanes,Furgón,Híbrido,220
+2021,Magallanes,Furgón,Eléctrico,119
+2021,Magallanes,Camión,Catalítico,1851
+2021,Magallanes,Camión,No catalítico,426
+2021,Magallanes,Camión,Híbrido,182
+2021,Magallanes,Camión,Eléctrico,105
+2021,Magallanes,Bus,Catalítico,1150
+2021,Magallanes,Bus,No catalítico,261
+2021,Magallanes,Bus,Híbrido,110
+2021,Magallanes,Bus,Eléctrico,61
+2021,Magallanes,Taxi,Catalítico,1118
+2021,Magallanes,Taxi,No catalítico,264
+2021,Magallanes,Taxi,Híbrido,106
+2021,Magallanes,Taxi,Eléctrico,62
+2021,Magallanes,Minibús,Catalítico,743
+2021,Magallanes,Minibús,No catalítico,173
+2021,Magallanes,Minibús,Híbrido,71
+2021,Magallanes,Minibús,Eléctrico,41
+2021,Magallanes,Otros,Catalítico,732
+2021,Magallanes,Otros,No catalítico,181
+2021,Magallanes,Otros,Híbrido,70
+2021,Magallanes,Otros,Eléctrico,42
+2022,Arica y Parinacota,Automóvil,Catalítico,24880
+2022,Arica y Parinacota,Automóvil,No catalítico,5384
+2022,Arica y Parinacota,Automóvil,Híbrido,2417
+2022,Arica y Parinacota,Automóvil,Eléctrico,1541
+2022,Arica y Parinacota,Camioneta,Catalítico,8194
+2022,Arica y Parinacota,Camioneta,No catalítico,1792
+2022,Arica y Parinacota,Camioneta,Híbrido,778
+2022,Arica y Parinacota,Camioneta,Eléctrico,534
+2022,Arica y Parinacota,Motocicleta,Catalítico,4086
+2022,Arica y Parinacota,Motocicleta,No catalítico,919
+2022,Arica y Parinacota,Motocicleta,Híbrido,418
+2022,Arica y Parinacota,Motocicleta,Eléctrico,251
+2022,Arica y Parinacota,Furgón,Catalítico,2685
+2022,Arica y Parinacota,Furgón,No catalítico,634
+2022,Arica y Parinacota,Furgón,Híbrido,284
+2022,Arica y Parinacota,Furgón,Eléctrico,175
+2022,Arica y Parinacota,Camión,Catalítico,2410
+2022,Arica y Parinacota,Camión,No catalítico,481
+2022,Arica y Parinacota,Camión,Híbrido,224
+2022,Arica y Parinacota,Camión,Eléctrico,142
+2022,Arica y Parinacota,Bus,Catalítico,1443
+2022,Arica y Parinacota,Bus,No catalítico,317
+2022,Arica y Parinacota,Bus,Híbrido,138
+2022,Arica y Parinacota,Bus,Eléctrico,88
+2022,Arica y Parinacota,Taxi,Catalítico,1432
+2022,Arica y Parinacota,Taxi,No catalítico,301
+2022,Arica y Parinacota,Taxi,Híbrido,139
+2022,Arica y Parinacota,Taxi,Eléctrico,87
+2022,Arica y Parinacota,Minibús,Catalítico,898
+2022,Arica y Parinacota,Minibús,No catalítico,210
+2022,Arica y Parinacota,Minibús,Híbrido,86
+2022,Arica y Parinacota,Minibús,Eléctrico,57
+2022,Arica y Parinacota,Otros,Catalítico,903
+2022,Arica y Parinacota,Otros,No catalítico,203
+2022,Arica y Parinacota,Otros,Híbrido,87
+2022,Arica y Parinacota,Otros,Eléctrico,55
+2022,Tarapacá,Automóvil,Catalítico,37679
+2022,Tarapacá,Automóvil,No catalítico,7956
+2022,Tarapacá,Automóvil,Híbrido,3411
+2022,Tarapacá,Automóvil,Eléctrico,2120
+2022,Tarapacá,Camioneta,Catalítico,12676
+2022,Tarapacá,Camioneta,No catalítico,2665
+2022,Tarapacá,Camioneta,Híbrido,1250
+2022,Tarapacá,Camioneta,Eléctrico,790
+2022,Tarapacá,Motocicleta,Catalítico,6273
+2022,Tarapacá,Motocicleta,No catalítico,1424
+2022,Tarapacá,Motocicleta,Híbrido,638
+2022,Tarapacá,Motocicleta,Eléctrico,396
+2022,Tarapacá,Furgón,Catalítico,4174
+2022,Tarapacá,Furgón,No catalítico,873
+2022,Tarapacá,Furgón,Híbrido,421
+2022,Tarapacá,Furgón,Eléctrico,243
+2022,Tarapacá,Camión,Catalítico,3579
+2022,Tarapacá,Camión,No catalítico,789
+2022,Tarapacá,Camión,Híbrido,333
+2022,Tarapacá,Camión,Eléctrico,217
+2022,Tarapacá,Bus,Catalítico,2058
+2022,Tarapacá,Bus,No catalítico,469
+2022,Tarapacá,Bus,Híbrido,198
+2022,Tarapacá,Bus,Eléctrico,131
+2022,Tarapacá,Taxi,Catalítico,2039
+2022,Tarapacá,Taxi,No catalítico,435
+2022,Tarapacá,Taxi,Híbrido,194
+2022,Tarapacá,Taxi,Eléctrico,128
+2022,Tarapacá,Minibús,Catalítico,1426
+2022,Tarapacá,Minibús,No catalítico,305
+2022,Tarapacá,Minibús,Híbrido,130
+2022,Tarapacá,Minibús,Eléctrico,80
+2022,Tarapacá,Otros,Catalítico,1361
+2022,Tarapacá,Otros,No catalítico,312
+2022,Tarapacá,Otros,Híbrido,129
+2022,Tarapacá,Otros,Eléctrico,83
+2022,Antofagasta,Automóvil,Catalítico,87661
+2022,Antofagasta,Automóvil,No catalítico,18998
+2022,Antofagasta,Automóvil,Híbrido,8696
+2022,Antofagasta,Automóvil,Eléctrico,5532
+2022,Antofagasta,Camioneta,Catalítico,32558
+2022,Antofagasta,Camioneta,No catalítico,6618
+2022,Antofagasta,Camioneta,Híbrido,2899
+2022,Antofagasta,Camioneta,Eléctrico,1944
+2022,Antofagasta,Motocicleta,Catalítico,15941
+2022,Antofagasta,Motocicleta,No catalítico,3552
+2022,Antofagasta,Motocicleta,Híbrido,1494
+2022,Antofagasta,Motocicleta,Eléctrico,959
+2022,Antofagasta,Furgón,Catalítico,10229
+2022,Antofagasta,Furgón,No catalítico,2178
+2022,Antofagasta,Furgón,Híbrido,986
+2022,Antofagasta,Furgón,Eléctrico,641
+2022,Antofagasta,Camión,Catalítico,9095
+2022,Antofagasta,Camión,No catalítico,1829
+2022,Antofagasta,Camión,Híbrido,816
+2022,Antofagasta,Camión,Eléctrico,529
+2022,Antofagasta,Bus,Catalítico,5321
+2022,Antofagasta,Bus,No catalítico,1133
+2022,Antofagasta,Bus,Híbrido,491
+2022,Antofagasta,Bus,Eléctrico,317
+2022,Antofagasta,Taxi,Catalítico,5050
+2022,Antofagasta,Taxi,No catalítico,1095
+2022,Antofagasta,Taxi,Híbrido,487
+2022,Antofagasta,Taxi,Eléctrico,308
+2022,Antofagasta,Minibús,Catalítico,3575
+2022,Antofagasta,Minibús,No catalítico,788
+2022,Antofagasta,Minibús,Híbrido,338
+2022,Antofagasta,Minibús,Eléctrico,222
+2022,Antofagasta,Otros,Catalítico,3394
+2022,Antofagasta,Otros,No catalítico,760
+2022,Antofagasta,Otros,Híbrido,355
+2022,Antofagasta,Otros,Eléctrico,204
+2022,Atacama,Automóvil,Catalítico,39990
+2022,Atacama,Automóvil,No catalítico,8518
+2022,Atacama,Automóvil,Híbrido,3807
+2022,Atacama,Automóvil,Eléctrico,2400
+2022,Atacama,Camioneta,Catalítico,13243
+2022,Atacama,Camioneta,No catalítico,2973
+2022,Atacama,Camioneta,Híbrido,1417
+2022,Atacama,Camioneta,Eléctrico,833
+2022,Atacama,Motocicleta,Catalítico,6767
+2022,Atacama,Motocicleta,No catalítico,1459
+2022,Atacama,Motocicleta,Híbrido,692
+2022,Atacama,Motocicleta,Eléctrico,433
+2022,Atacama,Furgón,Catalítico,4718
+2022,Atacama,Furgón,No catalítico,1052
+2022,Atacama,Furgón,Híbrido,451
+2022,Atacama,Furgón,Eléctrico,287
+2022,Atacama,Camión,Catalítico,3901
+2022,Atacama,Camión,No catalítico,816
+2022,Atacama,Camión,Híbrido,363
+2022,Atacama,Camión,Eléctrico,234
+2022,Atacama,Bus,Catalítico,2234
+2022,Atacama,Bus,No catalítico,514
+2022,Atacama,Bus,Híbrido,232
+2022,Atacama,Bus,Eléctrico,140
+2022,Atacama,Taxi,Catalítico,2219
+2022,Atacama,Taxi,No catalítico,528
+2022,Atacama,Taxi,Híbrido,219
+2022,Atacama,Taxi,Eléctrico,143
+2022,Atacama,Minibús,Catalítico,1517
+2022,Atacama,Minibús,No catalítico,336
+2022,Atacama,Minibús,Híbrido,154
+2022,Atacama,Minibús,Eléctrico,99
+2022,Atacama,Otros,Catalítico,1623
+2022,Atacama,Otros,No catalítico,348
+2022,Atacama,Otros,Híbrido,157
+2022,Atacama,Otros,Eléctrico,91
+2022,Coquimbo,Automóvil,Catalítico,59740
+2022,Coquimbo,Automóvil,No catalítico,13699
+2022,Coquimbo,Automóvil,Híbrido,5939
+2022,Coquimbo,Automóvil,Eléctrico,3638
+2022,Coquimbo,Camioneta,Catalítico,21785
+2022,Coquimbo,Camioneta,No catalítico,4577
+2022,Coquimbo,Camioneta,Híbrido,1947
+2022,Coquimbo,Camioneta,Eléctrico,1265
+2022,Coquimbo,Motocicleta,Catalítico,10408
+2022,Coquimbo,Motocicleta,No catalítico,2221
+2022,Coquimbo,Motocicleta,Híbrido,1037
+2022,Coquimbo,Motocicleta,Eléctrico,626
+2022,Coquimbo,Furgón,Catalítico,7247
+2022,Coquimbo,Furgón,No catalítico,1582
+2022,Coquimbo,Furgón,Híbrido,663
+2022,Coquimbo,Furgón,Eléctrico,406
+2022,Coquimbo,Camión,Catalítico,5550
+2022,Coquimbo,Camión,No catalítico,1264
+2022,Coquimbo,Camión,Híbrido,554
+2022,Coquimbo,Camión,Eléctrico,367
+2022,Coquimbo,Bus,Catalítico,3559
+2022,Coquimbo,Bus,No catalítico,750
+2022,Coquimbo,Bus,Híbrido,330
+2022,Coquimbo,Bus,Eléctrico,213
+2022,Coquimbo,Taxi,Catalítico,3471
+2022,Coquimbo,Taxi,No catalítico,736
+2022,Coquimbo,Taxi,Híbrido,329
+2022,Coquimbo,Taxi,Eléctrico,210
+2022,Coquimbo,Minibús,Catalítico,2393
+2022,Coquimbo,Minibús,No catalítico,486
+2022,Coquimbo,Minibús,Híbrido,225
+2022,Coquimbo,Minibús,Eléctrico,143
+2022,Coquimbo,Otros,Catalítico,2365
+2022,Coquimbo,Otros,No catalítico,479
+2022,Coquimbo,Otros,Híbrido,215
+2022,Coquimbo,Otros,Eléctrico,147
+2022,Valparaíso,Automóvil,Catalítico,234691
+2022,Valparaíso,Automóvil,No catalítico,53459
+2022,Valparaíso,Automóvil,Híbrido,24497
+2022,Valparaíso,Automóvil,Eléctrico,15382
+2022,Valparaíso,Camioneta,Catalítico,83468
+2022,Valparaíso,Camioneta,No catalítico,17725
+2022,Valparaíso,Camioneta,Híbrido,7728
+2022,Valparaíso,Camioneta,Eléctrico,5204
+2022,Valparaíso,Motocicleta,Catalítico,42131
+2022,Valparaíso,Motocicleta,No catalítico,9430
+2022,Valparaíso,Motocicleta,Híbrido,3936
+2022,Valparaíso,Motocicleta,Eléctrico,2630
+2022,Valparaíso,Furgón,Catalítico,28823
+2022,Valparaíso,Furgón,No catalítico,5783
+2022,Valparaíso,Furgón,Híbrido,2658
+2022,Valparaíso,Furgón,Eléctrico,1774
+2022,Valparaíso,Camión,Catalítico,23700
+2022,Valparaíso,Camión,No catalítico,4870
+2022,Valparaíso,Camión,Híbrido,2245
+2022,Valparaíso,Camión,Eléctrico,1359
+2022,Valparaíso,Bus,Catalítico,13954
+2022,Valparaíso,Bus,No catalítico,3062
+2022,Valparaíso,Bus,Híbrido,1287
+2022,Valparaíso,Bus,Eléctrico,832
+2022,Valparaíso,Taxi,Catalítico,14394
+2022,Valparaíso,Taxi,No catalítico,3066
+2022,Valparaíso,Taxi,Híbrido,1357
+2022,Valparaíso,Taxi,Eléctrico,873
+2022,Valparaíso,Minibús,Catalítico,9420
+2022,Valparaíso,Minibús,No catalítico,2106
+2022,Valparaíso,Minibús,Híbrido,877
+2022,Valparaíso,Minibús,Eléctrico,595
+2022,Valparaíso,Otros,Catalítico,9672
+2022,Valparaíso,Otros,No catalítico,1983
+2022,Valparaíso,Otros,Híbrido,944
+2022,Valparaíso,Otros,Eléctrico,568
+2022,Metropolitana,Automóvil,Catalítico,743252
+2022,Metropolitana,Automóvil,No catalítico,155225
+2022,Metropolitana,Automóvil,Híbrido,68986
+2022,Metropolitana,Automóvil,Eléctrico,42577
+2022,Metropolitana,Camioneta,Catalítico,255444
+2022,Metropolitana,Camioneta,No catalítico,56333
+2022,Metropolitana,Camioneta,Híbrido,25383
+2022,Metropolitana,Camioneta,Eléctrico,14815
+2022,Metropolitana,Motocicleta,Catalítico,119602
+2022,Metropolitana,Motocicleta,No catalítico,26020
+2022,Metropolitana,Motocicleta,Híbrido,11873
+2022,Metropolitana,Motocicleta,Eléctrico,7542
+2022,Metropolitana,Furgón,Catalítico,83093
+2022,Metropolitana,Furgón,No catalítico,18059
+2022,Metropolitana,Furgón,Híbrido,8466
+2022,Metropolitana,Furgón,Eléctrico,4921
+2022,Metropolitana,Camión,Catalítico,66716
+2022,Metropolitana,Camión,No catalítico,15372
+2022,Metropolitana,Camión,Híbrido,6622
+2022,Metropolitana,Camión,Eléctrico,4297
+2022,Metropolitana,Bus,Catalítico,40531
+2022,Metropolitana,Bus,No catalítico,9331
+2022,Metropolitana,Bus,Híbrido,3864
+2022,Metropolitana,Bus,Eléctrico,2464
+2022,Metropolitana,Taxi,Catalítico,40029
+2022,Metropolitana,Taxi,No catalítico,8894
+2022,Metropolitana,Taxi,Híbrido,3995
+2022,Metropolitana,Taxi,Eléctrico,2575
+2022,Metropolitana,Minibús,Catalítico,29017
+2022,Metropolitana,Minibús,No catalítico,6271
+2022,Metropolitana,Minibús,Híbrido,2610
+2022,Metropolitana,Minibús,Eléctrico,1651
+2022,Metropolitana,Otros,Catalítico,28509
+2022,Metropolitana,Otros,No catalítico,5917
+2022,Metropolitana,Otros,Híbrido,2790
+2022,Metropolitana,Otros,Eléctrico,1636
+2022,O'Higgins,Automóvil,Catalítico,102003
+2022,O'Higgins,Automóvil,No catalítico,21538
+2022,O'Higgins,Automóvil,Híbrido,9629
+2022,O'Higgins,Automóvil,Eléctrico,5877
+2022,O'Higgins,Camioneta,Catalítico,34260
+2022,O'Higgins,Camioneta,No catalítico,7489
+2022,O'Higgins,Camioneta,Híbrido,3308
+2022,O'Higgins,Camioneta,Eléctrico,2075
+2022,O'Higgins,Motocicleta,Catalítico,17151
+2022,O'Higgins,Motocicleta,No catalítico,3829
+2022,O'Higgins,Motocicleta,Híbrido,1683
+2022,O'Higgins,Motocicleta,Eléctrico,1057
+2022,O'Higgins,Furgón,Catalítico,11915
+2022,O'Higgins,Furgón,No catalítico,2559
+2022,O'Higgins,Furgón,Híbrido,1079
+2022,O'Higgins,Furgón,Eléctrico,692
+2022,O'Higgins,Camión,Catalítico,10093
+2022,O'Higgins,Camión,No catalítico,2071
+2022,O'Higgins,Camión,Híbrido,927
+2022,O'Higgins,Camión,Eléctrico,594
+2022,O'Higgins,Bus,Catalítico,5728
+2022,O'Higgins,Bus,No catalítico,1207
+2022,O'Higgins,Bus,Híbrido,559
+2022,O'Higgins,Bus,Eléctrico,373
+2022,O'Higgins,Taxi,Catalítico,5787
+2022,O'Higgins,Taxi,No catalítico,1278
+2022,O'Higgins,Taxi,Híbrido,541
+2022,O'Higgins,Taxi,Eléctrico,369
+2022,O'Higgins,Minibús,Catalítico,3761
+2022,O'Higgins,Minibús,No catalítico,824
+2022,O'Higgins,Minibús,Híbrido,384
+2022,O'Higgins,Minibús,Eléctrico,243
+2022,O'Higgins,Otros,Catalítico,4045
+2022,O'Higgins,Otros,No catalítico,855
+2022,O'Higgins,Otros,Híbrido,392
+2022,O'Higgins,Otros,Eléctrico,230
+2022,Maule,Automóvil,Catalítico,126710
+2022,Maule,Automóvil,No catalítico,25272
+2022,Maule,Automóvil,Híbrido,11624
+2022,Maule,Automóvil,Eléctrico,7582
+2022,Maule,Camioneta,Catalítico,42584
+2022,Maule,Camioneta,No catalítico,9147
+2022,Maule,Camioneta,Híbrido,4052
+2022,Maule,Camioneta,Eléctrico,2548
+2022,Maule,Motocicleta,Catalítico,21689
+2022,Maule,Motocicleta,No catalítico,4419
+2022,Maule,Motocicleta,Híbrido,2000
+2022,Maule,Motocicleta,Eléctrico,1322
+2022,Maule,Furgón,Catalítico,13965
+2022,Maule,Furgón,No catalítico,2955
+2022,Maule,Furgón,Híbrido,1360
+2022,Maule,Furgón,Eléctrico,829
+2022,Maule,Camión,Catalítico,12069
+2022,Maule,Camión,No catalítico,2580
+2022,Maule,Camión,Híbrido,1108
+2022,Maule,Camión,Eléctrico,714
+2022,Maule,Bus,Catalítico,6693
+2022,Maule,Bus,No catalítico,1564
+2022,Maule,Bus,Híbrido,657
+2022,Maule,Bus,Eléctrico,424
+2022,Maule,Taxi,Catalítico,6795
+2022,Maule,Taxi,No catalítico,1530
+2022,Maule,Taxi,Híbrido,682
+2022,Maule,Taxi,Eléctrico,442
+2022,Maule,Minibús,Catalítico,4679
+2022,Maule,Minibús,No catalítico,1023
+2022,Maule,Minibús,Híbrido,431
+2022,Maule,Minibús,Eléctrico,288
+2022,Maule,Otros,Catalítico,4703
+2022,Maule,Otros,No catalítico,1029
+2022,Maule,Otros,Híbrido,449
+2022,Maule,Otros,Eléctrico,282
+2022,Ñuble,Automóvil,Catalítico,51660
+2022,Ñuble,Automóvil,No catalítico,11400
+2022,Ñuble,Automóvil,Híbrido,4790
+2022,Ñuble,Automóvil,Eléctrico,3127
+2022,Ñuble,Camioneta,Catalítico,17877
+2022,Ñuble,Camioneta,No catalítico,3933
+2022,Ñuble,Camioneta,Híbrido,1656
+2022,Ñuble,Camioneta,Eléctrico,1097
+2022,Ñuble,Motocicleta,Catalítico,8828
+2022,Ñuble,Motocicleta,No catalítico,1885
+2022,Ñuble,Motocicleta,Híbrido,866
+2022,Ñuble,Motocicleta,Eléctrico,530
+2022,Ñuble,Furgón,Catalítico,5601
+2022,Ñuble,Furgón,No catalítico,1199
+2022,Ñuble,Furgón,Híbrido,560
+2022,Ñuble,Furgón,Eléctrico,367
+2022,Ñuble,Camión,Catalítico,4938
+2022,Ñuble,Camión,No catalítico,1091
+2022,Ñuble,Camión,Híbrido,490
+2022,Ñuble,Camión,Eléctrico,304
+2022,Ñuble,Bus,Catalítico,2911
+2022,Ñuble,Bus,No catalítico,630
+2022,Ñuble,Bus,Híbrido,270
+2022,Ñuble,Bus,Eléctrico,186
+2022,Ñuble,Taxi,Catalítico,2945
+2022,Ñuble,Taxi,No catalítico,614
+2022,Ñuble,Taxi,Híbrido,288
+2022,Ñuble,Taxi,Eléctrico,184
+2022,Ñuble,Minibús,Catalítico,1909
+2022,Ñuble,Minibús,No catalítico,431
+2022,Ñuble,Minibús,Híbrido,197
+2022,Ñuble,Minibús,Eléctrico,113
+2022,Ñuble,Otros,Catalítico,2026
+2022,Ñuble,Otros,No catalítico,404
+2022,Ñuble,Otros,Híbrido,192
+2022,Ñuble,Otros,Eléctrico,120
+2022,Biobío,Automóvil,Catalítico,202406
+2022,Biobío,Automóvil,No catalítico,47804
+2022,Biobío,Automóvil,Híbrido,20691
+2022,Biobío,Automóvil,Eléctrico,12381
+2022,Biobío,Camioneta,Catalítico,71539
+2022,Biobío,Camioneta,No catalítico,15225
+2022,Biobío,Camioneta,Híbrido,7415
+2022,Biobío,Camioneta,Eléctrico,4489
+2022,Biobío,Motocicleta,Catalítico,37193
+2022,Biobío,Motocicleta,No catalítico,8234
+2022,Biobío,Motocicleta,Híbrido,3721
+2022,Biobío,Motocicleta,Eléctrico,2151
+2022,Biobío,Furgón,Catalítico,25283
+2022,Biobío,Furgón,No catalítico,5171
+2022,Biobío,Furgón,Híbrido,2417
+2022,Biobío,Furgón,Eléctrico,1426
+2022,Biobío,Camión,Catalítico,21317
+2022,Biobío,Camión,No catalítico,4202
+2022,Biobío,Camión,Híbrido,2071
+2022,Biobío,Camión,Eléctrico,1269
+2022,Biobío,Bus,Catalítico,12197
+2022,Biobío,Bus,No catalítico,2706
+2022,Biobío,Bus,Híbrido,1243
+2022,Biobío,Bus,Eléctrico,767
+2022,Biobío,Taxi,Catalítico,12025
+2022,Biobío,Taxi,No catalítico,2643
+2022,Biobío,Taxi,Híbrido,1126
+2022,Biobío,Taxi,Eléctrico,740
+2022,Biobío,Minibús,Catalítico,7788
+2022,Biobío,Minibús,No catalítico,1757
+2022,Biobío,Minibús,Híbrido,760
+2022,Biobío,Minibús,Eléctrico,498
+2022,Biobío,Otros,Catalítico,8031
+2022,Biobío,Otros,No catalítico,1743
+2022,Biobío,Otros,Híbrido,798
+2022,Biobío,Otros,Eléctrico,498
+2022,La Araucanía,Automóvil,Catalítico,159232
+2022,La Araucanía,Automóvil,No catalítico,35772
+2022,La Araucanía,Automóvil,Híbrido,14932
+2022,La Araucanía,Automóvil,Eléctrico,9418
+2022,La Araucanía,Camioneta,Catalítico,55637
+2022,La Araucanía,Camioneta,No catalítico,12256
+2022,La Araucanía,Camioneta,Híbrido,5123
+2022,La Araucanía,Camioneta,Eléctrico,3392
+2022,La Araucanía,Motocicleta,Catalítico,27953
+2022,La Araucanía,Motocicleta,No catalítico,5904
+2022,La Araucanía,Motocicleta,Híbrido,2711
+2022,La Araucanía,Motocicleta,Eléctrico,1580
+2022,La Araucanía,Furgón,Catalítico,17444
+2022,La Araucanía,Furgón,No catalítico,3969
+2022,La Araucanía,Furgón,Híbrido,1763
+2022,La Araucanía,Furgón,Eléctrico,1095
+2022,La Araucanía,Camión,Catalítico,15029
+2022,La Araucanía,Camión,No catalítico,3307
+2022,La Araucanía,Camión,Híbrido,1418
+2022,La Araucanía,Camión,Eléctrico,900
+2022,La Araucanía,Bus,Catalítico,8788
+2022,La Araucanía,Bus,No catalítico,1997
+2022,La Araucanía,Bus,Híbrido,857
+2022,La Araucanía,Bus,Eléctrico,557
+2022,La Araucanía,Taxi,Catalítico,9100
+2022,La Araucanía,Taxi,No catalítico,2032
+2022,La Araucanía,Taxi,Híbrido,894
+2022,La Araucanía,Taxi,Eléctrico,559
+2022,La Araucanía,Minibús,Catalítico,6148
+2022,La Araucanía,Minibús,No catalítico,1329
+2022,La Araucanía,Minibús,Híbrido,614
+2022,La Araucanía,Minibús,Eléctrico,350
+2022,La Araucanía,Otros,Catalítico,6207
+2022,La Araucanía,Otros,No catalítico,1373
+2022,La Araucanía,Otros,Híbrido,593
+2022,La Araucanía,Otros,Eléctrico,359
+2022,Los Ríos,Automóvil,Catalítico,45727
+2022,Los Ríos,Automóvil,No catalítico,10070
+2022,Los Ríos,Automóvil,Híbrido,4152
+2022,Los Ríos,Automóvil,Eléctrico,2759
+2022,Los Ríos,Camioneta,Catalítico,14785
+2022,Los Ríos,Camioneta,No catalítico,3429
+2022,Los Ríos,Camioneta,Híbrido,1519
+2022,Los Ríos,Camioneta,Eléctrico,949
+2022,Los Ríos,Motocicleta,Catalítico,7893
+2022,Los Ríos,Motocicleta,No catalítico,1719
+2022,Los Ríos,Motocicleta,Híbrido,750
+2022,Los Ríos,Motocicleta,Eléctrico,471
+2022,Los Ríos,Furgón,Catalítico,5125
+2022,Los Ríos,Furgón,No catalítico,1118
+2022,Los Ríos,Furgón,Híbrido,517
+2022,Los Ríos,Furgón,Eléctrico,323
+2022,Los Ríos,Camión,Catalítico,4235
+2022,Los Ríos,Camión,No catalítico,956
+2022,Los Ríos,Camión,Híbrido,426
+2022,Los Ríos,Camión,Eléctrico,274
+2022,Los Ríos,Bus,Catalítico,2565
+2022,Los Ríos,Bus,No catalítico,565
+2022,Los Ríos,Bus,Híbrido,237
+2022,Los Ríos,Bus,Eléctrico,154
+2022,Los Ríos,Taxi,Catalítico,2519
+2022,Los Ríos,Taxi,No catalítico,552
+2022,Los Ríos,Taxi,Híbrido,254
+2022,Los Ríos,Taxi,Eléctrico,157
+2022,Los Ríos,Minibús,Catalítico,1686
+2022,Los Ríos,Minibús,No catalítico,351
+2022,Los Ríos,Minibús,Híbrido,161
+2022,Los Ríos,Minibús,Eléctrico,107
+2022,Los Ríos,Otros,Catalítico,1710
+2022,Los Ríos,Otros,No catalítico,359
+2022,Los Ríos,Otros,Híbrido,171
+2022,Los Ríos,Otros,Eléctrico,103
+2022,Los Lagos,Automóvil,Catalítico,82226
+2022,Los Lagos,Automóvil,No catalítico,17269
+2022,Los Lagos,Automóvil,Híbrido,7955
+2022,Los Lagos,Automóvil,Eléctrico,4791
+2022,Los Lagos,Camioneta,Catalítico,27140
+2022,Los Lagos,Camioneta,No catalítico,5963
+2022,Los Lagos,Camioneta,Híbrido,2787
+2022,Los Lagos,Camioneta,Eléctrico,1740
+2022,Los Lagos,Motocicleta,Catalítico,14133
+2022,Los Lagos,Motocicleta,No catalítico,2976
+2022,Los Lagos,Motocicleta,Híbrido,1349
+2022,Los Lagos,Motocicleta,Eléctrico,810
+2022,Los Lagos,Furgón,Catalítico,9260
+2022,Los Lagos,Furgón,No catalítico,1930
+2022,Los Lagos,Furgón,Híbrido,870
+2022,Los Lagos,Furgón,Eléctrico,570
+2022,Los Lagos,Camión,Catalítico,7358
+2022,Los Lagos,Camión,No catalítico,1716
+2022,Los Lagos,Camión,Híbrido,722
+2022,Los Lagos,Camión,Eléctrico,466
+2022,Los Lagos,Bus,Catalítico,4617
+2022,Los Lagos,Bus,No catalítico,972
+2022,Los Lagos,Bus,Híbrido,450
+2022,Los Lagos,Bus,Eléctrico,281
+2022,Los Lagos,Taxi,Catalítico,4423
+2022,Los Lagos,Taxi,No catalítico,1026
+2022,Los Lagos,Taxi,Híbrido,466
+2022,Los Lagos,Taxi,Eléctrico,293
+2022,Los Lagos,Minibús,Catalítico,3017
+2022,Los Lagos,Minibús,No catalítico,650
+2022,Los Lagos,Minibús,Híbrido,290
+2022,Los Lagos,Minibús,Eléctrico,197
+2022,Los Lagos,Otros,Catalítico,3131
+2022,Los Lagos,Otros,No catalítico,696
+2022,Los Lagos,Otros,Híbrido,303
+2022,Los Lagos,Otros,Eléctrico,184
+2022,Aysén,Automóvil,Catalítico,10031
+2022,Aysén,Automóvil,No catalítico,2260
+2022,Aysén,Automóvil,Híbrido,961
+2022,Aysén,Automóvil,Eléctrico,626
+2022,Aysén,Camioneta,Catalítico,3616
+2022,Aysén,Camioneta,No catalítico,749
+2022,Aysén,Camioneta,Híbrido,341
+2022,Aysén,Camioneta,Eléctrico,224
+2022,Aysén,Motocicleta,Catalítico,1752
+2022,Aysén,Motocicleta,No catalítico,366
+2022,Aysén,Motocicleta,Híbrido,172
+2022,Aysén,Motocicleta,Eléctrico,110
+2022,Aysén,Furgón,Catalítico,1193
+2022,Aysén,Furgón,No catalítico,249
+2022,Aysén,Furgón,Híbrido,111
+2022,Aysén,Furgón,Eléctrico,72
+2022,Aysén,Camión,Catalítico,954
+2022,Aysén,Camión,No catalítico,203
+2022,Aysén,Camión,Híbrido,98
+2022,Aysén,Camión,Eléctrico,57
+2022,Aysén,Bus,Catalítico,562
+2022,Aysén,Bus,No catalítico,128
+2022,Aysén,Bus,Híbrido,54
+2022,Aysén,Bus,Eléctrico,34
+2022,Aysén,Taxi,Catalítico,585
+2022,Aysén,Taxi,No catalítico,131
+2022,Aysén,Taxi,Híbrido,56
+2022,Aysén,Taxi,Eléctrico,36
+2022,Aysén,Minibús,Catalítico,378
+2022,Aysén,Minibús,No catalítico,87
+2022,Aysén,Minibús,Híbrido,39
+2022,Aysén,Minibús,Eléctrico,24
+2022,Aysén,Otros,Catalítico,399
+2022,Aysén,Otros,No catalítico,86
+2022,Aysén,Otros,Híbrido,39
+2022,Aysén,Otros,Eléctrico,24
+2022,Magallanes,Automóvil,Catalítico,20594
+2022,Magallanes,Automóvil,No catalítico,4283
+2022,Magallanes,Automóvil,Híbrido,1877
+2022,Magallanes,Automóvil,Eléctrico,1252
+2022,Magallanes,Camioneta,Catalítico,7015
+2022,Magallanes,Camioneta,No catalítico,1489
+2022,Magallanes,Camioneta,Híbrido,675
+2022,Magallanes,Camioneta,Eléctrico,413
+2022,Magallanes,Motocicleta,Catalítico,3573
+2022,Magallanes,Motocicleta,No catalítico,731
+2022,Magallanes,Motocicleta,Híbrido,334
+2022,Magallanes,Motocicleta,Eléctrico,216
+2022,Magallanes,Furgón,Catalítico,2338
+2022,Magallanes,Furgón,No catalítico,511
+2022,Magallanes,Furgón,Híbrido,228
+2022,Magallanes,Furgón,Eléctrico,143
+2022,Magallanes,Camión,Catalítico,1865
+2022,Magallanes,Camión,No catalítico,440
+2022,Magallanes,Camión,Híbrido,186
+2022,Magallanes,Camión,Eléctrico,114
+2022,Magallanes,Bus,Catalítico,1149
+2022,Magallanes,Bus,No catalítico,254
+2022,Magallanes,Bus,Híbrido,113
+2022,Magallanes,Bus,Eléctrico,72
+2022,Magallanes,Taxi,Catalítico,1175
+2022,Magallanes,Taxi,No catalítico,264
+2022,Magallanes,Taxi,Híbrido,118
+2022,Magallanes,Taxi,Eléctrico,74
+2022,Magallanes,Minibús,Catalítico,773
+2022,Magallanes,Minibús,No catalítico,167
+2022,Magallanes,Minibús,Híbrido,74
+2022,Magallanes,Minibús,Eléctrico,48
+2022,Magallanes,Otros,Catalítico,775
+2022,Magallanes,Otros,No catalítico,167
+2022,Magallanes,Otros,Híbrido,76
+2022,Magallanes,Otros,Eléctrico,47
+2023,Arica y Parinacota,Automóvil,Catalítico,26186
+2023,Arica y Parinacota,Automóvil,No catalítico,4942
+2023,Arica y Parinacota,Automóvil,Híbrido,2452
+2023,Arica y Parinacota,Automóvil,Eléctrico,1900
+2023,Arica y Parinacota,Camioneta,Catalítico,8459
+2023,Arica y Parinacota,Camioneta,No catalítico,1748
+2023,Arica y Parinacota,Camioneta,Híbrido,845
+2023,Arica y Parinacota,Camioneta,Eléctrico,675
+2023,Arica y Parinacota,Motocicleta,Catalítico,4530
+2023,Arica y Parinacota,Motocicleta,No catalítico,853
+2023,Arica y Parinacota,Motocicleta,Híbrido,425
+2023,Arica y Parinacota,Motocicleta,Eléctrico,340
+2023,Arica y Parinacota,Furgón,Catalítico,2867
+2023,Arica y Parinacota,Furgón,No catalítico,604
+2023,Arica y Parinacota,Furgón,Híbrido,278
+2023,Arica y Parinacota,Furgón,Eléctrico,220
+2023,Arica y Parinacota,Camión,Catalítico,2502
+2023,Arica y Parinacota,Camión,No catalítico,505
+2023,Arica y Parinacota,Camión,Híbrido,239
+2023,Arica y Parinacota,Camión,Eléctrico,182
+2023,Arica y Parinacota,Bus,Catalítico,1490
+2023,Arica y Parinacota,Bus,No catalítico,306
+2023,Arica y Parinacota,Bus,Híbrido,139
+2023,Arica y Parinacota,Bus,Eléctrico,113
+2023,Arica y Parinacota,Taxi,Catalítico,1401
+2023,Arica y Parinacota,Taxi,No catalítico,283
+2023,Arica y Parinacota,Taxi,Híbrido,146
+2023,Arica y Parinacota,Taxi,Eléctrico,115
+2023,Arica y Parinacota,Minibús,Catalítico,969
+2023,Arica y Parinacota,Minibús,No catalítico,193
+2023,Arica y Parinacota,Minibús,Híbrido,96
+2023,Arica y Parinacota,Minibús,Eléctrico,74
+2023,Arica y Parinacota,Otros,Catalítico,932
+2023,Arica y Parinacota,Otros,No catalítico,201
+2023,Arica y Parinacota,Otros,Híbrido,98
+2023,Arica y Parinacota,Otros,Eléctrico,80
+2023,Tarapacá,Automóvil,Catalítico,36671
+2023,Tarapacá,Automóvil,No catalítico,7252
+2023,Tarapacá,Automóvil,Híbrido,3670
+2023,Tarapacá,Automóvil,Eléctrico,2964
+2023,Tarapacá,Camioneta,Catalítico,13273
+2023,Tarapacá,Camioneta,No catalítico,2661
+2023,Tarapacá,Camioneta,Híbrido,1289
+2023,Tarapacá,Camioneta,Eléctrico,967
+2023,Tarapacá,Motocicleta,Catalítico,6233
+2023,Tarapacá,Motocicleta,No catalítico,1327
+2023,Tarapacá,Motocicleta,Híbrido,632
+2023,Tarapacá,Motocicleta,Eléctrico,503
+2023,Tarapacá,Furgón,Catalítico,4506
+2023,Tarapacá,Furgón,No catalítico,830
+2023,Tarapacá,Furgón,Híbrido,414
+2023,Tarapacá,Furgón,Eléctrico,330
+2023,Tarapacá,Camión,Catalítico,3793
+2023,Tarapacá,Camión,No catalítico,722
+2023,Tarapacá,Camión,Híbrido,357
+2023,Tarapacá,Camión,Eléctrico,295
+2023,Tarapacá,Bus,Catalítico,2105
+2023,Tarapacá,Bus,No catalítico,456
+2023,Tarapacá,Bus,Híbrido,212
+2023,Tarapacá,Bus,Eléctrico,168
+2023,Tarapacá,Taxi,Catalítico,2119
+2023,Tarapacá,Taxi,No catalítico,420
+2023,Tarapacá,Taxi,Híbrido,217
+2023,Tarapacá,Taxi,Eléctrico,164
+2023,Tarapacá,Minibús,Catalítico,1406
+2023,Tarapacá,Minibús,No catalítico,286
+2023,Tarapacá,Minibús,Híbrido,136
+2023,Tarapacá,Minibús,Eléctrico,109
+2023,Tarapacá,Otros,Catalítico,1480
+2023,Tarapacá,Otros,No catalítico,294
+2023,Tarapacá,Otros,Híbrido,148
+2023,Tarapacá,Otros,Eléctrico,116
+2023,Antofagasta,Automóvil,Catalítico,95851
+2023,Antofagasta,Automóvil,No catalítico,19417
+2023,Antofagasta,Automóvil,Híbrido,9322
+2023,Antofagasta,Automóvil,Eléctrico,7641
+2023,Antofagasta,Camioneta,Catalítico,33814
+2023,Antofagasta,Camioneta,No catalítico,6490
+2023,Antofagasta,Camioneta,Híbrido,3107
+2023,Antofagasta,Camioneta,Eléctrico,2456
+2023,Antofagasta,Motocicleta,Catalítico,16383
+2023,Antofagasta,Motocicleta,No catalítico,3357
+2023,Antofagasta,Motocicleta,Híbrido,1648
+2023,Antofagasta,Motocicleta,Eléctrico,1308
+2023,Antofagasta,Furgón,Catalítico,11165
+2023,Antofagasta,Furgón,No catalítico,2106
+2023,Antofagasta,Furgón,Híbrido,1016
+2023,Antofagasta,Furgón,Eléctrico,812
+2023,Antofagasta,Camión,Catalítico,9104
+2023,Antofagasta,Camión,No catalítico,1746
+2023,Antofagasta,Camión,Híbrido,853
+2023,Antofagasta,Camión,Eléctrico,735
+2023,Antofagasta,Bus,Catalítico,5228
+2023,Antofagasta,Bus,No catalítico,1096
+2023,Antofagasta,Bus,Híbrido,522
+2023,Antofagasta,Bus,Eléctrico,441
+2023,Antofagasta,Taxi,Catalítico,5575
+2023,Antofagasta,Taxi,No catalítico,1123
+2023,Antofagasta,Taxi,Híbrido,504
+2023,Antofagasta,Taxi,Eléctrico,428
+2023,Antofagasta,Minibús,Catalítico,3795
+2023,Antofagasta,Minibús,No catalítico,714
+2023,Antofagasta,Minibús,Híbrido,371
+2023,Antofagasta,Minibús,Eléctrico,293
+2023,Antofagasta,Otros,Catalítico,3483
+2023,Antofagasta,Otros,No catalítico,744
+2023,Antofagasta,Otros,Híbrido,370
+2023,Antofagasta,Otros,Eléctrico,293
+2023,Atacama,Automóvil,Catalítico,42269
+2023,Atacama,Automóvil,No catalítico,8615
+2023,Atacama,Automóvil,Híbrido,4189
+2023,Atacama,Automóvil,Eléctrico,3343
+2023,Atacama,Camioneta,Catalítico,14762
+2023,Atacama,Camioneta,No catalítico,2988
+2023,Atacama,Camioneta,Híbrido,1431
+2023,Atacama,Camioneta,Eléctrico,1106
+2023,Atacama,Motocicleta,Catalítico,7591
+2023,Atacama,Motocicleta,No catalítico,1525
+2023,Atacama,Motocicleta,Híbrido,692
+2023,Atacama,Motocicleta,Eléctrico,561
+2023,Atacama,Furgón,Catalítico,4805
+2023,Atacama,Furgón,No catalítico,937
+2023,Atacama,Furgón,Híbrido,489
+2023,Atacama,Furgón,Eléctrico,384
+2023,Atacama,Camión,Catalítico,4151
+2023,Atacama,Camión,No catalítico,777
+2023,Atacama,Camión,Híbrido,389
+2023,Atacama,Camión,Eléctrico,304
+2023,Atacama,Bus,Catalítico,2437
+2023,Atacama,Bus,No catalítico,498
+2023,Atacama,Bus,Híbrido,236
+2023,Atacama,Bus,Eléctrico,185
+2023,Atacama,Taxi,Catalítico,2457
+2023,Atacama,Taxi,No catalítico,486
+2023,Atacama,Taxi,Híbrido,234
+2023,Atacama,Taxi,Eléctrico,181
+2023,Atacama,Minibús,Catalítico,1662
+2023,Atacama,Minibús,No catalítico,316
+2023,Atacama,Minibús,Híbrido,153
+2023,Atacama,Minibús,Eléctrico,126
+2023,Atacama,Otros,Catalítico,1610
+2023,Atacama,Otros,No catalítico,315
+2023,Atacama,Otros,Híbrido,159
+2023,Atacama,Otros,Eléctrico,120
+2023,Coquimbo,Automóvil,Catalítico,63954
+2023,Coquimbo,Automóvil,No catalítico,13226
+2023,Coquimbo,Automóvil,Híbrido,6216
+2023,Coquimbo,Automóvil,Eléctrico,4869
+2023,Coquimbo,Camioneta,Catalítico,20887
+2023,Coquimbo,Camioneta,No catalítico,4242
+2023,Coquimbo,Camioneta,Híbrido,2177
+2023,Coquimbo,Camioneta,Eléctrico,1697
+2023,Coquimbo,Motocicleta,Catalítico,11224
+2023,Coquimbo,Motocicleta,No catalítico,2129
+2023,Coquimbo,Motocicleta,Híbrido,1074
+2023,Coquimbo,Motocicleta,Eléctrico,860
+2023,Coquimbo,Furgón,Catalítico,7174
+2023,Coquimbo,Furgón,No catalítico,1406
+2023,Coquimbo,Furgón,Híbrido,671
+2023,Coquimbo,Furgón,Eléctrico,564
+2023,Coquimbo,Camión,Catalítico,6150
+2023,Coquimbo,Camión,No catalítico,1224
+2023,Coquimbo,Camión,Híbrido,579
+2023,Coquimbo,Camión,Eléctrico,455
+2023,Coquimbo,Bus,Catalítico,3803
+2023,Coquimbo,Bus,No catalítico,741
+2023,Coquimbo,Bus,Híbrido,353
+2023,Coquimbo,Bus,Eléctrico,277
+2023,Coquimbo,Taxi,Catalítico,3762
+2023,Coquimbo,Taxi,No catalítico,751
+2023,Coquimbo,Taxi,Híbrido,352
+2023,Coquimbo,Taxi,Eléctrico,280
+2023,Coquimbo,Minibús,Catalítico,2438
+2023,Coquimbo,Minibús,No catalítico,482
+2023,Coquimbo,Minibús,Híbrido,238
+2023,Coquimbo,Minibús,Eléctrico,182
+2023,Coquimbo,Otros,Catalítico,2361
+2023,Coquimbo,Otros,No catalítico,474
+2023,Coquimbo,Otros,Híbrido,235
+2023,Coquimbo,Otros,Eléctrico,189
+2023,Valparaíso,Automóvil,Catalítico,248131
+2023,Valparaíso,Automóvil,No catalítico,51403
+2023,Valparaíso,Automóvil,Híbrido,24538
+2023,Valparaíso,Automóvil,Eléctrico,19851
+2023,Valparaíso,Camioneta,Catalítico,90075
+2023,Valparaíso,Camioneta,No catalítico,17437
+2023,Valparaíso,Camioneta,Híbrido,8275
+2023,Valparaíso,Camioneta,Eléctrico,6551
+2023,Valparaíso,Motocicleta,Catalítico,42110
+2023,Valparaíso,Motocicleta,No catalítico,8633
+2023,Valparaíso,Motocicleta,Híbrido,4311
+2023,Valparaíso,Motocicleta,Eléctrico,3373
+2023,Valparaíso,Furgón,Catalítico,27719
+2023,Valparaíso,Furgón,No catalítico,5981
+2023,Valparaíso,Furgón,Híbrido,2697
+2023,Valparaíso,Furgón,Eléctrico,2201
+2023,Valparaíso,Camión,Catalítico,25117
+2023,Valparaíso,Camión,No catalítico,4933
+2023,Valparaíso,Camión,Híbrido,2322
+2023,Valparaíso,Camión,Eléctrico,1949
+2023,Valparaíso,Bus,Catalítico,14084
+2023,Valparaíso,Bus,No catalítico,2951
+2023,Valparaíso,Bus,Híbrido,1375
+2023,Valparaíso,Bus,Eléctrico,1182
+2023,Valparaíso,Taxi,Catalítico,13890
+2023,Valparaíso,Taxi,No catalítico,2995
+2023,Valparaíso,Taxi,Híbrido,1342
+2023,Valparaíso,Taxi,Eléctrico,1075
+2023,Valparaíso,Minibús,Catalítico,9302
+2023,Valparaíso,Minibús,No catalítico,1899
+2023,Valparaíso,Minibús,Híbrido,921
+2023,Valparaíso,Minibús,Eléctrico,787
+2023,Valparaíso,Otros,Catalítico,10146
+2023,Valparaíso,Otros,No catalítico,2015
+2023,Valparaíso,Otros,Híbrido,969
+2023,Valparaíso,Otros,Eléctrico,784
+2023,Metropolitana,Automóvil,Catalítico,746772
+2023,Metropolitana,Automóvil,No catalítico,154742
+2023,Metropolitana,Automóvil,Híbrido,72085
+2023,Metropolitana,Automóvil,Eléctrico,61447
+2023,Metropolitana,Camioneta,Catalítico,263774
+2023,Metropolitana,Camioneta,No catalítico,50164
+2023,Metropolitana,Camioneta,Híbrido,25092
+2023,Metropolitana,Camioneta,Eléctrico,20745
+2023,Metropolitana,Motocicleta,Catalítico,135119
+2023,Metropolitana,Motocicleta,No catalítico,26265
+2023,Metropolitana,Motocicleta,Híbrido,12257
+2023,Metropolitana,Motocicleta,Eléctrico,10247
+2023,Metropolitana,Furgón,Catalítico,87873
+2023,Metropolitana,Furgón,No catalítico,17143
+2023,Metropolitana,Furgón,Híbrido,8607
+2023,Metropolitana,Furgón,Eléctrico,6707
+2023,Metropolitana,Camión,Catalítico,69905
+2023,Metropolitana,Camión,No catalítico,14995
+2023,Metropolitana,Camión,Híbrido,6807
+2023,Metropolitana,Camión,Eléctrico,5433
+2023,Metropolitana,Bus,Catalítico,43330
+2023,Metropolitana,Bus,No catalítico,8513
+2023,Metropolitana,Bus,Híbrido,4101
+2023,Metropolitana,Bus,Eléctrico,3536
+2023,Metropolitana,Taxi,Catalítico,43741
+2023,Metropolitana,Taxi,No catalítico,8418
+2023,Metropolitana,Taxi,Híbrido,4333
+2023,Metropolitana,Taxi,Eléctrico,3494
+2023,Metropolitana,Minibús,Catalítico,29913
+2023,Metropolitana,Minibús,No catalítico,5608
+2023,Metropolitana,Minibús,Híbrido,2873
+2023,Metropolitana,Minibús,Eléctrico,2274
+2023,Metropolitana,Otros,Catalítico,29508
+2023,Metropolitana,Otros,No catalítico,5570
+2023,Metropolitana,Otros,Híbrido,2912
+2023,Metropolitana,Otros,Eléctrico,2146
+2023,O'Higgins,Automóvil,Catalítico,102574
+2023,O'Higgins,Automóvil,No catalítico,20822
+2023,O'Higgins,Automóvil,Híbrido,10582
+2023,O'Higgins,Automóvil,Eléctrico,8154
+2023,O'Higgins,Camioneta,Catalítico,34503
+2023,O'Higgins,Camioneta,No catalítico,7400
+2023,O'Higgins,Camioneta,Híbrido,3531
+2023,O'Higgins,Camioneta,Eléctrico,2906
+2023,O'Higgins,Motocicleta,Catalítico,18617
+2023,O'Higgins,Motocicleta,No catalítico,3543
+2023,O'Higgins,Motocicleta,Híbrido,1776
+2023,O'Higgins,Motocicleta,Eléctrico,1351
+2023,O'Higgins,Furgón,Catalítico,11648
+2023,O'Higgins,Furgón,No catalítico,2531
+2023,O'Higgins,Furgón,Híbrido,1188
+2023,O'Higgins,Furgón,Eléctrico,920
+2023,O'Higgins,Camión,Catalítico,10439
+2023,O'Higgins,Camión,No catalítico,1947
+2023,O'Higgins,Camión,Híbrido,953
+2023,O'Higgins,Camión,Eléctrico,774
+2023,O'Higgins,Bus,Catalítico,6200
+2023,O'Higgins,Bus,No catalítico,1204
+2023,O'Higgins,Bus,Híbrido,581
+2023,O'Higgins,Bus,Eléctrico,454
+2023,O'Higgins,Taxi,Catalítico,5829
+2023,O'Higgins,Taxi,No catalítico,1260
+2023,O'Higgins,Taxi,Híbrido,569
+2023,O'Higgins,Taxi,Eléctrico,489
+2023,O'Higgins,Minibús,Catalítico,4199
+2023,O'Higgins,Minibús,No catalítico,791
+2023,O'Higgins,Minibús,Híbrido,378
+2023,O'Higgins,Minibús,Eléctrico,308
+2023,O'Higgins,Otros,Catalítico,4121
+2023,O'Higgins,Otros,No catalítico,779
+2023,O'Higgins,Otros,Híbrido,381
+2023,O'Higgins,Otros,Eléctrico,304
+2023,Maule,Automóvil,Catalítico,130554
+2023,Maule,Automóvil,No catalítico,25355
+2023,Maule,Automóvil,Híbrido,12046
+2023,Maule,Automóvil,Eléctrico,9712
+2023,Maule,Camioneta,Catalítico,42724
+2023,Maule,Camioneta,No catalítico,9167
+2023,Maule,Camioneta,Híbrido,4368
+2023,Maule,Camioneta,Eléctrico,3373
+2023,Maule,Motocicleta,Catalítico,21835
+2023,Maule,Motocicleta,No catalítico,4440
+2023,Maule,Motocicleta,Híbrido,2100
+2023,Maule,Motocicleta,Eléctrico,1771
+2023,Maule,Furgón,Catalítico,13936
+2023,Maule,Furgón,No catalítico,2904
+2023,Maule,Furgón,Híbrido,1437
+2023,Maule,Furgón,Eléctrico,1134
+2023,Maule,Camión,Catalítico,11661
+2023,Maule,Camión,No catalítico,2505
+2023,Maule,Camión,Híbrido,1214
+2023,Maule,Camión,Eléctrico,923
+2023,Maule,Bus,Catalítico,7456
+2023,Maule,Bus,No catalítico,1440
+2023,Maule,Bus,Híbrido,717
+2023,Maule,Bus,Eléctrico,552
+2023,Maule,Taxi,Catalítico,7039
+2023,Maule,Taxi,No catalítico,1499
+2023,Maule,Taxi,Híbrido,730
+2023,Maule,Taxi,Eléctrico,540
+2023,Maule,Minibús,Catalítico,4655
+2023,Maule,Minibús,No catalítico,1012
+2023,Maule,Minibús,Híbrido,456
+2023,Maule,Minibús,Eléctrico,379
+2023,Maule,Otros,Catalítico,4750
+2023,Maule,Otros,No catalítico,989
+2023,Maule,Otros,Híbrido,468
+2023,Maule,Otros,Eléctrico,382
+2023,Ñuble,Automóvil,Catalítico,53189
+2023,Ñuble,Automóvil,No catalítico,10007
+2023,Ñuble,Automóvil,Híbrido,5186
+2023,Ñuble,Automóvil,Eléctrico,3986
+2023,Ñuble,Camioneta,Catalítico,18570
+2023,Ñuble,Camioneta,No catalítico,3609
+2023,Ñuble,Camioneta,Híbrido,1769
+2023,Ñuble,Camioneta,Eléctrico,1438
+2023,Ñuble,Motocicleta,Catalítico,9052
+2023,Ñuble,Motocicleta,No catalítico,1736
+2023,Ñuble,Motocicleta,Híbrido,870
+2023,Ñuble,Motocicleta,Eléctrico,693
+2023,Ñuble,Furgón,Catalítico,5827
+2023,Ñuble,Furgón,No catalítico,1167
+2023,Ñuble,Furgón,Híbrido,571
+2023,Ñuble,Furgón,Eléctrico,461
+2023,Ñuble,Camión,Catalítico,4932
+2023,Ñuble,Camión,No catalítico,1045
+2023,Ñuble,Camión,Híbrido,476
+2023,Ñuble,Camión,Eléctrico,399
+2023,Ñuble,Bus,Catalítico,2891
+2023,Ñuble,Bus,No catalítico,604
+2023,Ñuble,Bus,Híbrido,293
+2023,Ñuble,Bus,Eléctrico,225
+2023,Ñuble,Taxi,Catalítico,3026
+2023,Ñuble,Taxi,No catalítico,599
+2023,Ñuble,Taxi,Híbrido,298
+2023,Ñuble,Taxi,Eléctrico,234
+2023,Ñuble,Minibús,Catalítico,1934
+2023,Ñuble,Minibús,No catalítico,400
+2023,Ñuble,Minibús,Híbrido,191
+2023,Ñuble,Minibús,Eléctrico,161
+2023,Ñuble,Otros,Catalítico,1947
+2023,Ñuble,Otros,No catalítico,390
+2023,Ñuble,Otros,Híbrido,194
+2023,Ñuble,Otros,Eléctrico,161
+2023,Biobío,Automóvil,Catalítico,216948
+2023,Biobío,Automóvil,No catalítico,42520
+2023,Biobío,Automóvil,Híbrido,21817
+2023,Biobío,Automóvil,Eléctrico,17426
+2023,Biobío,Camioneta,Catalítico,74979
+2023,Biobío,Camioneta,No catalítico,15805
+2023,Biobío,Camioneta,Híbrido,7722
+2023,Biobío,Camioneta,Eléctrico,5893
+2023,Biobío,Motocicleta,Catalítico,37129
+2023,Biobío,Motocicleta,No catalítico,7549
+2023,Biobío,Motocicleta,Híbrido,3557
+2023,Biobío,Motocicleta,Eléctrico,2988
+2023,Biobío,Furgón,Catalítico,25850
+2023,Biobío,Furgón,No catalítico,5240
+2023,Biobío,Furgón,Híbrido,2477
+2023,Biobío,Furgón,Eléctrico,2009
+2023,Biobío,Camión,Catalítico,20668
+2023,Biobío,Camión,No catalítico,4288
+2023,Biobío,Camión,Híbrido,2101
+2023,Biobío,Camión,Eléctrico,1590
+2023,Biobío,Bus,Catalítico,13080
+2023,Biobío,Bus,No catalítico,2530
+2023,Biobío,Bus,Híbrido,1187
+2023,Biobío,Bus,Eléctrico,948
+2023,Biobío,Taxi,Catalítico,12698
+2023,Biobío,Taxi,No catalítico,2463
+2023,Biobío,Taxi,Híbrido,1209
+2023,Biobío,Taxi,Eléctrico,960
+2023,Biobío,Minibús,Catalítico,8659
+2023,Biobío,Minibús,No catalítico,1735
+2023,Biobío,Minibús,Híbrido,810
+2023,Biobío,Minibús,Eléctrico,686
+2023,Biobío,Otros,Catalítico,8407
+2023,Biobío,Otros,No catalítico,1711
+2023,Biobío,Otros,Híbrido,809
+2023,Biobío,Otros,Eléctrico,676
+2023,La Araucanía,Automóvil,Catalítico,166376
+2023,La Araucanía,Automóvil,No catalítico,33207
+2023,La Araucanía,Automóvil,Híbrido,15784
+2023,La Araucanía,Automóvil,Eléctrico,13143
+2023,La Araucanía,Camioneta,Catalítico,55613
+2023,La Araucanía,Camioneta,No catalítico,11369
+2023,La Araucanía,Camioneta,Híbrido,5272
+2023,La Araucanía,Camioneta,Eléctrico,4390
+2023,La Araucanía,Motocicleta,Catalítico,28122
+2023,La Araucanía,Motocicleta,No catalítico,5843
+2023,La Araucanía,Motocicleta,Híbrido,2689
+2023,La Araucanía,Motocicleta,Eléctrico,2198
+2023,La Araucanía,Furgón,Catalítico,18647
+2023,La Araucanía,Furgón,No catalítico,3795
+2023,La Araucanía,Furgón,Híbrido,1901
+2023,La Araucanía,Furgón,Eléctrico,1438
+2023,La Araucanía,Camión,Catalítico,16377
+2023,La Araucanía,Camión,No catalítico,3223
+2023,La Araucanía,Camión,Híbrido,1495
+2023,La Araucanía,Camión,Eléctrico,1256
+2023,La Araucanía,Bus,Catalítico,9491
+2023,La Araucanía,Bus,No catalítico,1907
+2023,La Araucanía,Bus,Híbrido,921
+2023,La Araucanía,Bus,Eléctrico,746
+2023,La Araucanía,Taxi,Catalítico,9541
+2023,La Araucanía,Taxi,No catalítico,1803
+2023,La Araucanía,Taxi,Híbrido,897
+2023,La Araucanía,Taxi,Eléctrico,770
+2023,La Araucanía,Minibús,Catalítico,6547
+2023,La Araucanía,Minibús,No catalítico,1229
+2023,La Araucanía,Minibús,Híbrido,624
+2023,La Araucanía,Minibús,Eléctrico,497
+2023,La Araucanía,Otros,Catalítico,6387
+2023,La Araucanía,Otros,No catalítico,1210
+2023,La Araucanía,Otros,Híbrido,640
+2023,La Araucanía,Otros,Eléctrico,507
+2023,Los Ríos,Automóvil,Catalítico,46691
+2023,Los Ríos,Automóvil,No catalítico,9117
+2023,Los Ríos,Automóvil,Híbrido,4560
+2023,Los Ríos,Automóvil,Eléctrico,3585
+2023,Los Ríos,Camioneta,Catalítico,16761
+2023,Los Ríos,Camioneta,No catalítico,3298
+2023,Los Ríos,Camioneta,Híbrido,1604
+2023,Los Ríos,Camioneta,Eléctrico,1226
+2023,Los Ríos,Motocicleta,Catalítico,7798
+2023,Los Ríos,Motocicleta,No catalítico,1607
+2023,Los Ríos,Motocicleta,Híbrido,781
+2023,Los Ríos,Motocicleta,Eléctrico,644
+2023,Los Ríos,Furgón,Catalítico,5515
+2023,Los Ríos,Furgón,No catalítico,1063
+2023,Los Ríos,Furgón,Híbrido,517
+2023,Los Ríos,Furgón,Eléctrico,396
+2023,Los Ríos,Camión,Catalítico,4626
+2023,Los Ríos,Camión,No catalítico,934
+2023,Los Ríos,Camión,Híbrido,425
+2023,Los Ríos,Camión,Eléctrico,330
+2023,Los Ríos,Bus,Catalítico,2691
+2023,Los Ríos,Bus,No catalítico,508
+2023,Los Ríos,Bus,Híbrido,247
+2023,Los Ríos,Bus,Eléctrico,199
+2023,Los Ríos,Taxi,Catalítico,2560
+2023,Los Ríos,Taxi,No catalítico,547
+2023,Los Ríos,Taxi,Híbrido,255
+2023,Los Ríos,Taxi,Eléctrico,206
+2023,Los Ríos,Minibús,Catalítico,1722
+2023,Los Ríos,Minibús,No catalítico,366
+2023,Los Ríos,Minibús,Híbrido,176
+2023,Los Ríos,Minibús,Eléctrico,134
+2023,Los Ríos,Otros,Catalítico,1823
+2023,Los Ríos,Otros,No catalítico,370
+2023,Los Ríos,Otros,Híbrido,172
+2023,Los Ríos,Otros,Eléctrico,144
+2023,Los Lagos,Automóvil,Catalítico,84510
+2023,Los Lagos,Automóvil,No catalítico,17423
+2023,Los Lagos,Automóvil,Híbrido,8200
+2023,Los Lagos,Automóvil,Eléctrico,6765
+2023,Los Lagos,Camioneta,Catalítico,29162
+2023,Los Lagos,Camioneta,No catalítico,5782
+2023,Los Lagos,Camioneta,Híbrido,2685
+2023,Los Lagos,Camioneta,Eléctrico,2190
+2023,Los Lagos,Motocicleta,Catalítico,14754
+2023,Los Lagos,Motocicleta,No catalítico,2848
+2023,Los Lagos,Motocicleta,Híbrido,1354
+2023,Los Lagos,Motocicleta,Eléctrico,1176
+2023,Los Lagos,Furgón,Catalítico,9443
+2023,Los Lagos,Furgón,No catalítico,2004
+2023,Los Lagos,Furgón,Híbrido,916
+2023,Los Lagos,Furgón,Eléctrico,777
+2023,Los Lagos,Camión,Catalítico,7731
+2023,Los Lagos,Camión,No catalítico,1646
+2023,Los Lagos,Camión,Híbrido,813
+2023,Los Lagos,Camión,Eléctrico,636
+2023,Los Lagos,Bus,Catalítico,4839
+2023,Los Lagos,Bus,No catalítico,989
+2023,Los Lagos,Bus,Híbrido,458
+2023,Los Lagos,Bus,Eléctrico,370
+2023,Los Lagos,Taxi,Catalítico,4788
+2023,Los Lagos,Taxi,No catalítico,985
+2023,Los Lagos,Taxi,Híbrido,459
+2023,Los Lagos,Taxi,Eléctrico,372
+2023,Los Lagos,Minibús,Catalítico,3112
+2023,Los Lagos,Minibús,No catalítico,663
+2023,Los Lagos,Minibús,Híbrido,305
+2023,Los Lagos,Minibús,Eléctrico,260
+2023,Los Lagos,Otros,Catalítico,3168
+2023,Los Lagos,Otros,No catalítico,664
+2023,Los Lagos,Otros,Híbrido,307
+2023,Los Lagos,Otros,Eléctrico,242
+2023,Aysén,Automóvil,Catalítico,10253
+2023,Aysén,Automóvil,No catalítico,2008
+2023,Aysén,Automóvil,Híbrido,1049
+2023,Aysén,Automóvil,Eléctrico,820
+2023,Aysén,Camioneta,Catalítico,3583
+2023,Aysén,Camioneta,No catalítico,754
+2023,Aysén,Camioneta,Híbrido,352
+2023,Aysén,Camioneta,Eléctrico,294
+2023,Aysén,Motocicleta,Catalítico,1801
+2023,Aysén,Motocicleta,No catalítico,359
+2023,Aysén,Motocicleta,Híbrido,168
+2023,Aysén,Motocicleta,Eléctrico,146
+2023,Aysén,Furgón,Catalítico,1195
+2023,Aysén,Furgón,No catalítico,254
+2023,Aysén,Furgón,Híbrido,116
+2023,Aysén,Furgón,Eléctrico,98
+2023,Aysén,Camión,Catalítico,1046
+2023,Aysén,Camión,No catalítico,210
+2023,Aysén,Camión,Híbrido,94
+2023,Aysén,Camión,Eléctrico,77
+2023,Aysén,Bus,Catalítico,629
+2023,Aysén,Bus,No catalítico,122
+2023,Aysén,Bus,Híbrido,57
+2023,Aysén,Bus,Eléctrico,46
+2023,Aysén,Taxi,Catalítico,629
+2023,Aysén,Taxi,No catalítico,116
+2023,Aysén,Taxi,Híbrido,59
+2023,Aysén,Taxi,Eléctrico,48
+2023,Aysén,Minibús,Catalítico,422
+2023,Aysén,Minibús,No catalítico,82
+2023,Aysén,Minibús,Híbrido,40
+2023,Aysén,Minibús,Eléctrico,31
+2023,Aysén,Otros,Catalítico,400
+2023,Aysén,Otros,No catalítico,79
+2023,Aysén,Otros,Híbrido,41
+2023,Aysén,Otros,Eléctrico,31
+2023,Magallanes,Automóvil,Catalítico,21034
+2023,Magallanes,Automóvil,No catalítico,4304
+2023,Magallanes,Automóvil,Híbrido,2070
+2023,Magallanes,Automóvil,Eléctrico,1642
+2023,Magallanes,Camioneta,Catalítico,7141
+2023,Magallanes,Camioneta,No catalítico,1509
+2023,Magallanes,Camioneta,Híbrido,705
+2023,Magallanes,Camioneta,Eléctrico,571
+2023,Magallanes,Motocicleta,Catalítico,3780
+2023,Magallanes,Motocicleta,No catalítico,745
+2023,Magallanes,Motocicleta,Híbrido,351
+2023,Magallanes,Motocicleta,Eléctrico,283
+2023,Magallanes,Furgón,Catalítico,2474
+2023,Magallanes,Furgón,No catalítico,471
+2023,Magallanes,Furgón,Híbrido,236
+2023,Magallanes,Furgón,Eléctrico,182
+2023,Magallanes,Camión,Catalítico,1986
+2023,Magallanes,Camión,No catalítico,399
+2023,Magallanes,Camión,Híbrido,199
+2023,Magallanes,Camión,Eléctrico,154
+2023,Magallanes,Bus,Catalítico,1208
+2023,Magallanes,Bus,No catalítico,252
+2023,Magallanes,Bus,Híbrido,116
+2023,Magallanes,Bus,Eléctrico,92
+2023,Magallanes,Taxi,Catalítico,1195
+2023,Magallanes,Taxi,No catalítico,232
+2023,Magallanes,Taxi,Híbrido,121
+2023,Magallanes,Taxi,Eléctrico,92
+2023,Magallanes,Minibús,Catalítico,798
+2023,Magallanes,Minibús,No catalítico,163
+2023,Magallanes,Minibús,Híbrido,79
+2023,Magallanes,Minibús,Eléctrico,62
+2023,Magallanes,Otros,Catalítico,828
+2023,Magallanes,Otros,No catalítico,159
+2023,Magallanes,Otros,Híbrido,82
+2023,Magallanes,Otros,Eléctrico,63
